@@ -92,8 +92,10 @@ def train_lightgbm(X_train, X_test, y_train, y_test, feature_names):
         train_data,
         num_boost_round=1000,
         valid_sets=[valid_data],
-        callbacks=[lgb.early_stopping(stopping_rounds=50)],
-        verbose_eval=100
+        callbacks=[
+            lgb.early_stopping(stopping_rounds=50),
+            lgb.log_evaluation(period=100)
+        ]
     )
     
     # Make predictions
