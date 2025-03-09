@@ -164,6 +164,19 @@ def merge_and_save_data(reference_dates):
         for i, df in enumerate(dataframes[1:]):  # Skip the first one (date_df)
             print(f"Merging dataframe {i+1} of {len(dataframes)-1}")
             try:
+                # Check if df has MultiIndex columns and flatten if needed
+                if isinstance(df.columns, pd.MultiIndex):
+                    print(f"DataFrame {i+1} has MultiIndex columns, flattening...")
+                    # Create a new DataFrame with flattened column names
+                    flat_df = pd.DataFrame()
+                    for col in df.columns:
+                        # Join the levels with underscore to create a flat name
+                        flat_name = '_'.join([str(c) for c in col if c])
+                        flat_df[flat_name] = df[col]
+                    # Make sure 'date' column is preserved
+                    flat_df['date'] = df['date'] if 'date' in df.columns else df[('date', '')]
+                    df = flat_df
+                    
                 merged_df = pd.merge(merged_df, df, on='date', how='left')
                 print(f"Merge successful, merged_df shape: {merged_df.shape}")
             except Exception as e:
@@ -258,8 +271,27 @@ def update_macro_data():
                 
                 # Merge all dataframes on date column
                 new_df = date_df
-                for df in dataframes[1:]:  # Skip the first one (date_df)
-                    new_df = pd.merge(new_df, df, on='date', how='left')
+                for i, df in enumerate(dataframes[1:]):  # Skip the first one (date_df)
+                    try:
+                        # Check if df has MultiIndex columns and flatten if needed
+                        if isinstance(df.columns, pd.MultiIndex):
+                            print(f"DataFrame {i+1} has MultiIndex columns, flattening...")
+                            # Create a new DataFrame with flattened column names
+                            flat_df = pd.DataFrame()
+                            for col in df.columns:
+                                # Join the levels with underscore to create a flat name
+                                flat_name = '_'.join([str(c) for c in col if c])
+                                flat_df[flat_name] = df[col]
+                            # Make sure 'date' column is preserved
+                            flat_df['date'] = df['date'] if 'date' in df.columns else df[('date', '')]
+                            df = flat_df
+                            
+                        new_df = pd.merge(new_df, df, on='date', how='left')
+                    except Exception as e:
+                        print(f"Error during merge: {e}")
+                        print(f"new_df columns: {new_df.columns}")
+                        print(f"df columns: {df.columns}")
+                        raise
                 
                 # Forward fill missing values
                 new_df = new_df.fillna(method='ffill')
@@ -283,6 +315,8 @@ def update_macro_data():
             merge_and_save_data(reference_dates)
     except Exception as e:
         print(f"Error updating macro data: {e}")
+        import traceback
+        traceback.print_exc()
 
 def main():
     """Main function to collect and save macro data"""

@@ -5,13 +5,14 @@ from bs4 import BeautifulSoup
 from datetime import datetime, timedelta
 import time
 import os
-from transformers import AutoTokenizer, AutoModelForSequenceClassification
-import torch
-from torch.nn.functional import softmax
 import re
 import json
-from newsapi import NewsApiClient
 import math
+import sys
+
+# Set environment variable to work around protobuf issue
+import os
+os.environ["PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION"] = "python"
 
 # Configuration
 OUTPUT_DIR = "data"
@@ -48,11 +49,30 @@ def ensure_output_dir():
     if not os.path.exists(OUTPUT_DIR):
         os.makedirs(OUTPUT_DIR)
 
+# Try to import transformers with error handling
+try:
+    from transformers import AutoTokenizer, AutoModelForSequenceClassification
+    import torch
+    from torch.nn.functional import softmax
+    TRANSFORMERS_AVAILABLE = True
+    print("Successfully imported transformers library")
+except Exception as e:
+    print(f"Warning: Could not import transformers library: {e}")
+    print("Will use rule-based sentiment analysis instead.")
+    TRANSFORMERS_AVAILABLE = False
+
+try:
+    from newsapi import NewsApiClient
+    NEWSAPI_AVAILABLE = True
+except Exception as e:
+    print(f"Warning: Could not import NewsAPI: {e}")
+    NEWSAPI_AVAILABLE = False
+
 class SentimentAnalyzer:
     def __init__(self):
-        # Load BERT model for sentiment analysis
-        self.tokenizer = AutoTokenizer.from_pretrained("ProsusAI/finbert")
-        self.model = AutoModelForSequenceClassification.from_pretrained("ProsusAI/finbert")
+        self.model = None
+        self.tokenizer = None
+        self.newsapi = None
         
         # Initialize NewsAPI client - you'll need to get an API key from newsapi.org
         try:
@@ -60,23 +80,77 @@ class SentimentAnalyzer:
             with open('config.json', 'r') as f:
                 config = json.load(f)
                 self.newsapi = NewsApiClient(api_key=config.get('newsapi_key', ''))
-        except:
-            print("Warning: NewsAPI key not found. Please add your key to config.json")
+        except Exception as e:
+            print(f"Warning: NewsAPI key not found: {e}")
             self.newsapi = None
+        
+        # Initialize BERT model if transformers is available
+        if TRANSFORMERS_AVAILABLE:
+            try:
+                print("Loading FinBERT model for sentiment analysis...")
+                self.tokenizer = AutoTokenizer.from_pretrained("ProsusAI/finbert")
+                self.model = AutoModelForSequenceClassification.from_pretrained("ProsusAI/finbert")
+                print("FinBERT model loaded successfully.")
+            except Exception as e:
+                print(f"Error loading FinBERT model: {e}")
+                print("Will use rule-based sentiment analysis instead.")
+                self.model = None
+                self.tokenizer = None
             
     def analyze_sentiment(self, headline):
-        """Analyze sentiment of a headline using FinBERT"""
-        inputs = self.tokenizer(headline, return_tensors="pt", padding=True, truncation=True, max_length=512)
-        with torch.no_grad():
-            outputs = self.model(**inputs)
+        """Analyze sentiment of a headline"""
+        if self.model is not None and self.tokenizer is not None:
+            # Use FinBERT for sentiment analysis
+            try:
+                inputs = self.tokenizer(headline, return_tensors="pt", padding=True, truncation=True, max_length=512)
+                with torch.no_grad():
+                    outputs = self.model(**inputs)
+                
+                # Get probabilities using softmax
+                probabilities = softmax(outputs.logits, dim=1)
+                
+                # FinBERT returns [negative, neutral, positive]
+                sentiment_score = probabilities[0][2].item() - probabilities[0][0].item()  # positive - negative
+                
+                return sentiment_score
+            except Exception as e:
+                print(f"Error in BERT sentiment analysis: {e}")
+                # Fall back to rule-based analysis
+                return self._rule_based_sentiment(headline)
+        else:
+            # Use rule-based sentiment analysis
+            return self._rule_based_sentiment(headline)
+    
+    def _rule_based_sentiment(self, headline):
+        """Simple rule-based sentiment analysis"""
+        headline_lower = headline.lower()
         
-        # Get probabilities using softmax
-        probabilities = softmax(outputs.logits, dim=1)
+        # Positive words related to gold
+        positive_words = [
+            "rise", "rising", "gain", "gains", "rally", "rallies", "surge", "surges", 
+            "jump", "jumps", "increase", "increases", "bullish", "bull", "uptrend",
+            "high", "higher", "highest", "record", "outperform", "outperforms", "strong",
+            "strength", "strengthen", "strengthens", "positive", "opportunity", "safe haven"
+        ]
         
-        # FinBERT returns [negative, neutral, positive]
-        sentiment_score = probabilities[0][2].item() - probabilities[0][0].item()  # positive - negative
+        # Negative words related to gold
+        negative_words = [
+            "fall", "falls", "drop", "drops", "decline", "declines", "plunge", "plunges",
+            "slide", "slides", "decrease", "decreases", "bearish", "bear", "downtrend",
+            "low", "lower", "lowest", "weak", "weakness", "weaken", "weakens", "negative",
+            "risk", "risky", "volatile", "volatility", "pressure", "pressured"
+        ]
         
-        return sentiment_score
+        # Count positive and negative words
+        positive_count = sum(1 for word in positive_words if word in headline_lower)
+        negative_count = sum(1 for word in negative_words if word in headline_lower)
+        
+        # Calculate sentiment score between -1 and 1
+        total_count = positive_count + negative_count
+        if total_count == 0:
+            return 0  # Neutral
+        
+        return (positive_count - negative_count) / total_count
     
     def classify_event_type(self, headline):
         """Classify the headline into an event type based on keywords"""
@@ -180,12 +254,15 @@ def fetch_gold_news_alternative():
     
     for source in sources:
         try:
+            print(f"Fetching news from {source['name']}...")
             response = requests.get(source['url'], headers={'User-Agent': 'Mozilla/5.0'})
             soup = BeautifulSoup(response.content, 'html.parser')
             
             # Extract headlines
             headlines = soup.select(source['headline_selector'])
             dates = soup.select(source['date_selector'])
+            
+            print(f"Found {len(headlines)} headlines from {source['name']}")
             
             for i, headline_elem in enumerate(headlines):
                 if i < len(dates):
@@ -200,7 +277,8 @@ def fetch_gold_news_alternative():
                             date_text = date_match.group(0)
                         
                         published_at = datetime.strptime(date_text, source['date_format'])
-                    except:
+                    except Exception as e:
+                        print(f"Date parsing error: {e}, using current time")
                         # If date parsing fails, use current time
                         published_at = datetime.now()
                     
@@ -237,11 +315,14 @@ def update_sentiment_data():
         
         # If NewsAPI fails or returns no results, try alternative sources
         if not news_items:
+            print("Using alternative news sources...")
             news_items = fetch_gold_news_alternative()
         
         if not news_items:
             print("No news items found from any source")
             return
+        
+        print(f"Collected {len(news_items)} news items")
         
         # Convert to DataFrame
         news_df = pd.DataFrame(news_items)
@@ -262,7 +343,7 @@ def update_sentiment_data():
         else:
             # Create new file
             news_df.to_csv(output_path, index=False)
-            print(f"Created new sentiment data file with {len(news_df)} news items")
+            print(f"Created new sentiment data file with {len(news_df)} news items at {output_path}")
         
         # Update decay weights for all entries
         if os.path.exists(output_path):
@@ -279,6 +360,8 @@ def update_sentiment_data():
             
     except Exception as e:
         print(f"Error updating sentiment data: {e}")
+        import traceback
+        traceback.print_exc()
 
 def main():
     """Main function to collect and save news sentiment data"""

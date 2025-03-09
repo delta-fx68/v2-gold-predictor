@@ -1,0 +1,19 @@
+{
+    "date_processed": "2025-03-09 18:41:34",
+    "train_end_date": "2024-03-08",
+    "total_records": 29542,
+    "train_records": 23634,
+    "test_records": 5908,
+    "price_columns": [
+        "atr_14",
+        "return_1h",
+        "return_24h",
+        "return_7d"
+    ],
+    "macro_columns": [
+        "gold_spx_corr"
+    ],
+    "sentiment_columns": [
+        "sentiment_momentum"
+    ]
+}
