@@ -125,6 +125,7 @@ def merge_and_save_data(reference_dates):
         
         # Create a DataFrame with reference dates as a column instead of index
         date_df = pd.DataFrame({'date': pd.DatetimeIndex(reference_dates)})
+        print(f"date_df shape: {date_df.shape}, columns: {date_df.columns}")
         
         # Convert all dataframes to have date as a column instead of using join
         dataframes = []
@@ -134,30 +135,42 @@ def merge_and_save_data(reference_dates):
         if dxy_data is not None:
             dxy_df = dxy_data.reset_index()
             dxy_df.rename(columns={'Date': 'date'}, inplace=True)
+            print(f"dxy_df shape: {dxy_df.shape}, columns: {dxy_df.columns}")
             dataframes.append(dxy_df)
         
         # Process treasury_data
         if treasury_data is not None:
             treasury_df = treasury_data.reset_index()
             treasury_df.rename(columns={'Date': 'date'}, inplace=True)
+            print(f"treasury_df shape: {treasury_df.shape}, columns: {treasury_df.columns}")
             dataframes.append(treasury_df)
         
         # Process gld_holdings
         if gld_holdings is not None:
             gld_df = gld_holdings.reset_index()
             gld_df.rename(columns={'Date': 'date'}, inplace=True)
+            print(f"gld_df shape: {gld_df.shape}, columns: {gld_df.columns}")
             dataframes.append(gld_df)
         
         # Process fed_rate
         if fed_rate is not None:
             fed_df = fed_rate.reset_index()
             fed_df.rename(columns={'Date': 'date'}, inplace=True)
+            print(f"fed_df shape: {fed_df.shape}, columns: {fed_df.columns}")
             dataframes.append(fed_df)
         
         # Merge all dataframes on date column
         merged_df = date_df
-        for df in dataframes[1:]:  # Skip the first one (date_df)
-            merged_df = pd.merge(merged_df, df, on='date', how='left')
+        for i, df in enumerate(dataframes[1:]):  # Skip the first one (date_df)
+            print(f"Merging dataframe {i+1} of {len(dataframes)-1}")
+            try:
+                merged_df = pd.merge(merged_df, df, on='date', how='left')
+                print(f"Merge successful, merged_df shape: {merged_df.shape}")
+            except Exception as e:
+                print(f"Error during merge: {e}")
+                print(f"merged_df columns: {merged_df.columns}")
+                print(f"df columns: {df.columns}")
+                raise
         
         # Forward fill missing values (use previous day's value)
         merged_df = merged_df.fillna(method='ffill')
@@ -178,6 +191,8 @@ def merge_and_save_data(reference_dates):
         return merged_df
     except Exception as e:
         print(f"Error merging and saving data: {e}")
+        import traceback
+        traceback.print_exc()
         return None
 
 def update_macro_data():
