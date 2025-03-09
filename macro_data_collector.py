@@ -225,42 +225,44 @@ def update_macro_data():
                 gld_holdings = fetch_gld_holdings()
                 fed_rate = fetch_fed_rate_decisions()
                 
-                # Create a DataFrame with new dates
-                date_df = pd.DataFrame(index=pd.DatetimeIndex(new_dates))
+                # Create a DataFrame with reference dates as a column instead of index
+                date_df = pd.DataFrame({'date': pd.DatetimeIndex(new_dates)})
                 
-                # Merge all data - use safe_join like in merge_and_save_data
-                new_df = date_df
+                # Convert all dataframes to have date as a column instead of using join
+                dataframes = []
+                dataframes.append(date_df)
                 
-                # Function to safely join dataframes
-                def safe_join(left_df, right_df):
-                    if right_df is None:
-                        return left_df
-                    
-                    # Make sure right_df has a simple DatetimeIndex
-                    if right_df.index.nlevels > 1:
-                        right_df = right_df.reset_index().set_index(right_df.index.names[0])
-                    
-                    # Join with outer to keep all dates
-                    return left_df.join(right_df, how='left')
-                
-                # Join each dataframe safely
+                # Process dxy_data
                 if dxy_data is not None:
-                    new_df = safe_join(new_df, dxy_data)
+                    dxy_df = dxy_data.reset_index()
+                    dxy_df.rename(columns={'Date': 'date'}, inplace=True)
+                    dataframes.append(dxy_df)
                 
+                # Process treasury_data
                 if treasury_data is not None:
-                    new_df = safe_join(new_df, treasury_data)
+                    treasury_df = treasury_data.reset_index()
+                    treasury_df.rename(columns={'Date': 'date'}, inplace=True)
+                    dataframes.append(treasury_df)
                 
+                # Process gld_holdings
                 if gld_holdings is not None:
-                    new_df = safe_join(new_df, gld_holdings)
+                    gld_df = gld_holdings.reset_index()
+                    gld_df.rename(columns={'Date': 'date'}, inplace=True)
+                    dataframes.append(gld_df)
                 
+                # Process fed_rate
                 if fed_rate is not None:
-                    new_df = safe_join(new_df, fed_rate)
+                    fed_df = fed_rate.reset_index()
+                    fed_df.rename(columns={'Date': 'date'}, inplace=True)
+                    dataframes.append(fed_df)
+                
+                # Merge all dataframes on date column
+                new_df = date_df
+                for df in dataframes[1:]:  # Skip the first one (date_df)
+                    new_df = pd.merge(new_df, df, on='date', how='left')
                 
                 # Forward fill missing values
                 new_df = new_df.fillna(method='ffill')
-                
-                # Reset index to make date a column
-                new_df = new_df.reset_index().rename(columns={'index': 'date'})
                 
                 # Add time column for consistency with MT5 data
                 new_df['time'] = new_df['date'].astype(str) + ' 00:00:00'
