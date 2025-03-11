@@ -1,0 +1,14 @@
+Model Evaluation Metrics
+=======================
+
+Date: 2025-03-10 14:31:17
+
+LightGBM Model:
+  RMSE: 438.157324
+  MAE: 388.489327
+  R²: -3.761334
+
+Stateful LSTM Model:
+  RMSE: 101.838055
+  MAE: 93.676806
+  R²: 0.721788

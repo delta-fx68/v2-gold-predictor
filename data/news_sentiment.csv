@@ -1,96 +1,432 @@
 timestamp,headline,event_type,sentiment_score,event_weight,decayed_weight
-2025-03-08 10:15:50,1 dead and several injured as tropical low tracks west across Australian east coast,other,0.0392179600894451,0.3,0.18896728872989138
-2025-03-08 10:00:43,"PEPTIDES: Unlocking Muscle Growth, Fat Loss, Gut Healing, Longevity & The Truth About GLP-1 Drugs – “Best Of” Episode",other,0.7097397744655609,0.3,0.1882810332081495
-2025-03-08 10:00:00,The 2026 World Cup Legacy Could Be An Oversaturated U.S. Soccer Market,other,0.4493729267269373,0.3,0.1882485604410769
-2025-03-08 10:00:00,Beech leaf-mining weevils are small. But researchers say they shouldn't be underestimated,other,0.7970994897186756,0.3,0.1882485604410769
-2025-03-08 09:43:00,"Malaysian businesses enhance collaboration with Uzbek energy, mining sectors",other,-0.822879433631897,0.3,0.18747991615198242
-2025-03-08 09:37:00,Federica Brignone wins a World Cup giant slalom and extends overall lead. Mikaela Shiffrin skis out,interest_rate,0.2805331647396087,0.6,0.3744187598372453
-2025-03-08 09:34:50,"11,333 Shares in DRDGOLD Limited (NYSE:DRD) Bought by QRG Capital Management Inc.",gold,0.918767001479864,0.5,0.31185297041414406
-2025-03-08 09:14:27,Rare cyclone weakens to a tropical low weather system as it approaches the Australian east coast,other,0.0160508323460817,0.3,0.18619610067670078
-2025-03-08 09:08:52,Howard Marks on the future of investing: 6 Key takeaways for investors,war,0.8097921386361122,0.9,0.5578381891857417
-2025-03-08 09:06:24,"Women, Wealth and Worth: Debunking 3 investment myths",other,0.8358484134078026,0.3,0.1858357056469112
-2025-03-08 09:01:52,'Chhaava' starts a gold rush: How Vicky Kaushal's blockbuster triggered a treasure hunt in this sleepy Madhya Pradesh village,gold,0.7335107401013374,0.5,0.3093884289714187
-2025-03-08 09:00:26,Watch: 'Worst is yet to come' as ex-cyclone nears Australia,other,0.0982523970305919,0.3,0.18556903076152403
-2025-03-08 09:00:01,AI’s Eye-Popping Price Tags: The New Tech Gold Rush,gold,0.6638159900903702,0.5,0.3092507041913622
-2025-03-08 09:00:00,‘Dropping by $10’: Expert explains the real reason why Pepsi prices may be going up at your gas station,other,0.230510912835598,0.3,0.18554967822376253
-2025-03-08 09:00:00,NDP betting on these people and ridings to reverse its electoral fortunes,other,-0.4637086689472198,0.3,0.18554967822376253
-2025-03-08 08:58:14,Seo Kang Jun And Jin Ki Joo Share A Romantic Moment In The Rain On “Undercover High School”,other,0.746543824672699,0.3,0.1854708003006059
-2025-03-08 08:56:51,Robinhood Markets (NASDAQ:HOOD) Now Covered by Analysts at Cantor Fitzgerald,other,0.9263921938836576,0.3,0.1854090608064008
-2025-03-08 08:52:45,"16,764 Shares in ATRenew Inc. (NYSE:RERE) Acquired by QRG Capital Management Inc.",other,0.9153477475047112,0.3,0.18522619456996328
-2025-03-08 08:47:55,"Easy Cut Studio now works with Siser Romeo, Siser Juliet and LOKLiK vinyl cutter",other,0.8111373111605644,0.3,0.18501085216983945
-2025-03-08 08:44:49,CoreCommodity Natural Resources ETF (NASDAQ:CCNR) Trading 1.5% Higher – Here’s What Happened,other,0.6238653659820557,0.3,0.18487286780841436
-2025-03-08 08:43:06,"Oppenheimer Asset Management Inc. Buys Shares of 16,614 Sandstorm Gold Ltd. (NYSE:SAND)",gold,0.909473955631256,0.5,0.3079941689864023
-2025-03-08 08:38:28,Happy Women’s Day 2025: How women investors have evolved in the past few years,other,0.6747387796640396,0.3,0.18459054364210026
-2025-03-08 08:37:53,"Ever Upwards For AISC, But Distinct Regional Variations Are Emerging",war,0.8041748777031898,0.9,0.5536938899509721
-2025-03-08 08:35:11,Viral video: Chhaava sparks gold rush in Burhanpur. Hundreds of villagers dig holes near Asirgarh Fort in search of gold,gold,0.5582451596856117,0.5,0.307407890239941
-2025-03-08 08:34:47,Alamos Gold Inc. (NYSE:AGI) Shares Sold by Bank of New York Mellon Corp,gold,0.9040774796158076,0.5,0.30737829737103395
-2025-03-08 08:32:49,FY2025 EPS Estimate for Capstone Copper Decreased by Analyst,other,0.0176205728203058,0.3,0.18433970431777333
-2025-03-08 08:32:48,Brokers Offer Predictions for Lundin Mining FY2025 Earnings,other,0.8971342220902443,0.3,0.1843389648832245
-2025-03-08 08:32:47,Short Interest in Northern Dynasty Minerals Ltd. (NYSEAMERICAN:NAK) Decreases By 12.0%,other,-0.007657915353775,0.3,0.1843382254516417
-2025-03-08 08:32:46,Raymond James Predicts Stronger Earnings for Lundin Mining,other,-0.9289634358137846,0.3,0.1843374860230249
-2025-03-08 08:31:00,Gorgeous Photos of Sheila Terry in the 1930s,other,0.8393442630767822,0.3,0.18425912340770487
-2025-03-08 08:30:46,Gold Fields (NYSE:GFI) Lowered to “Buy” Rating by StockNews.com,gold,0.2158383764326572,0.5,0.3070812935317407
-2025-03-08 08:30:06,CBI Files Case Against Gangs Smuggling Gold Days After Ranya Rao's Arrest,gold,0.2403874322772026,0.5,0.3070320260647141
-2025-03-08 08:22:55,Kinross Gold FY2025 EPS Estimate Lifted by Zacks Research,gold,0.4439042657613754,0.5,0.30650167028122965
-2025-03-08 08:17:30,Communities in line of ex-Tropical Cyclone Alfred's fire return to everyday life,other,0.8134560063481331,0.3,0.1836614135830192
-2025-03-08 08:13:43,"Gold price today: Gold prices remain flat around Rs 76,650/ 10 g, silver at Rs 97,260/kg",gold,0.1158163174986839,0.5,0.3058237589032721
-2025-03-08 08:06:23,'Ponman' OTT debut date out: When and where to stream Malayalam black comedy,other,0.906728805974126,0.3,0.18317068130125042
-2025-03-08 08:04:51,Barrick Gold (NYSE:GOLD) Upgraded by UBS Group to Buy Rating,gold,-0.6781409531831741,0.5,0.3051718284500022
-2025-03-08 08:00:00,Women in Iran fight for rights as economic crisis bites,crisis,0.7254247292876244,0.9,0.5486684680340741
-2025-03-08 07:58:43,YouTuber Nina Breaks Down Recalling Being Unable to Pay Rent after Hubby Buys Piece of Land,other,0.0310499332845211,0.3,0.18283300941761113
-2025-03-08 07:56:01,"XRP, ADA, SOL Fall Deeper Than Bitcoin as White House Crypto Summit Fails to Wow Traders",other,0.0060056895017623,0.3,0.18271423846355764
-2025-03-08 07:55:52,Alfred's approach was slow and suspenseful. Here's how it unfolded,other,0.8574073612689972,0.3,0.18270764233995437
-2025-03-08 07:52:44,Hudbay Minerals Q3 EPS Estimate Reduced by Raymond James,other,0.4470877908170223,0.3,0.18256991107339476
-2025-03-08 07:51:04,Olympiacos: Massive line outside the shop for the commemorative jersey – Watch the video,other,0.8823108412325382,0.3,0.1824966920678129
-2025-03-08 07:50:16,"Tropic Gold Premiere New Music Video For ""THE ANGELS ARE GONE""",gold,0.3795408606529236,0.5,0.3041025956267153
-2025-03-08 07:49:01,First Quantum Minerals Ltd. (TSE:FM) Receives C$21.57 Consensus PT from Analysts,other,-0.1495283246040344,0.3,0.18240667296126648
-2025-03-08 07:44:37,Gary Numan – The Fury / White Noise / Strange Charm / Machine + Soul (2025),other,0.8688764534890652,0.3,0.18221361112231116
-2025-03-08 07:38:02,IIFA 2025: Kartik-KJo's LOL Rehearsal Session Will Leave You In Splits,other,0.8039696514606476,0.3,0.18192513118176193
-2025-03-08 07:35:31,Runners retrace steps of 1908 Olympic marathon,other,0.8947622776031494,0.3,0.1818149722166801
-2025-03-08 07:34:55,Raymond James Analysts Reduce Earnings Estimates for IAMGOLD,gold,0.0226568775251507,0.5,0.3029811983345761
-2025-03-08 07:32:57,Ero Copper (NYSE:ERO) and Nitto Denko (OTCMKTS:NDEKY) Financial Comparison,other,0.8528668358922005,0.3,0.18170269336687273
-2025-03-08 07:32:57,Head-To-Head Comparison: Trevali Mining (OTCMKTS:TREVF) vs. American Lithium (NASDAQ:AMLI),other,0.1878089308738708,0.3,0.18170269336687273
-2025-03-08 07:31:43,New Hampshire Bitcoin Bill soars with 16-1 committee vote – Full house approval next?,other,-0.2065755128860473,0.3,0.18164876585880782
-2025-03-08 07:28:51,Berenberg Bank Reaffirms Buy Rating for Endeavour Mining (LON:EDV),other,0.2335330843925476,0.3,0.1815234826662627
-2025-03-08 07:26:00,"WoW Hotfixes - March 7, 2025",other,0.8970599174499512,0.3,0.1813990135202347
-2025-03-08 07:22:49,StockNews.com Begins Coverage on Golden Minerals (NYSE:AUMN),gold,0.8997440412640572,0.5,0.3021001458018387
-2025-03-08 07:22:47,Robinhood Markets (NASDAQ:HOOD) Stock Price Down 0.4% on Insider Selling,other,0.007147517055273,0.3,0.18125863332121186
-2025-03-08 07:20:54,Investors Buy Large Volume of Call Options on Barrick Gold (NYSE:GOLD),gold,0.4723300039768219,0.5,0.301960820390842
-2025-03-08 07:18:53,Newmont Co. (TSE:NGT) Receives Average Recommendation of “Moderate Buy” from Analysts,other,-0.8788615465164185,0.3,0.1810885771193792
-2025-03-08 07:16:54,Raymond James Issues Negative Estimate for IAMGOLD Earnings,gold,0.036790756508708,0.5,0.30167026125887736
-2025-03-08 07:16:53,Kinross Gold Q1 EPS Estimate Increased by Zacks Research,gold,-0.7710655853152275,0.5,0.3016690511809163
-2025-03-08 07:13:00,"'Worse to come', warns Australian PM - as heavy rain and flooding batters east coast",war,0.0390016222372651,0.9,0.5424970235366731
-2025-03-08 07:13:00,"'Worse to come', warns Australian PM - as heavy rain and flooding batter east coast",war,0.0310538932681083,0.9,0.5424970235366731
-2025-03-08 06:59:05,Stellar AfricaGold Inc. (OTCMKTS:STLXF) Short Interest Down 13.0% in February,gold,0.0107170287519693,0.5,0.30037945482059913
-2025-03-08 06:56:55,Contrasting Osisko Gold Royalties (NYSE:OR) and Osisko Mining (OTCMKTS:OBNNF),gold,0.9071171581745148,0.5,0.30022285831373596
-2025-03-08 06:55:00,Q1 Earnings Estimate for OceanaGold Issued By Raymond James,gold,0.8858460076153278,0.5,0.3000843986879912
-2025-03-08 06:55:00,Q1 EPS Estimates for Kinross Gold Raised by Zacks Research,gold,0.8640228398144245,0.5,0.3000843986879912
-2025-03-08 06:55:00,Q1 EPS Estimates for Kinross Gold Reduced by Raymond James,gold,0.7589719034731388,0.5,0.3000843986879912
-2025-03-08 06:54:47,Raymond James Issues Pessimistic Forecast for AEM Earnings,other,0.0478618713095784,0.3,0.1800412504488651
-2025-03-08 06:53:55,"Cyclone Alfred weakens but dangerous winds, flooding continue",other,0.074382490478456,0.3,0.18000370028867463
-2025-03-08 06:52:43,Agnico Eagle Mines (TSE:AEM) Price Target Raised to C$105.00 at Royal Bank of Canada,other,-0.8823009207844734,0.3,0.17995172068795734
-2025-03-08 06:51:41,Hong Kong Tycoons Rescue Embattled Star With Brisbane Casino Deal,other,0.5137934535741806,0.3,0.17990697250418236
-2025-03-08 06:45:52,Vicky Kaushal's 'Chhaava' sends locals on treasure hunt for Mughals' looted Gold around Asirgarh Fort - WATCH,gold,0.7096352726221085,0.5,0.29942548510797745
-2025-03-08 06:45:22,"Our favorite tools, Hyatt and Alaska wins to enjoy now, and more [Week in Review]",other,0.8770285211503506,0.3,0.17963367299775992
-2025-03-08 06:43:22,"PayPal honey extension has again ""featured"" flag in Chrome web store",other,0.5289670675992966,0.3,0.17954722673971932
-2025-03-08 06:40:52,Shaping the Century: 25 brilliant Irish women in 2025,other,0.6873267441987991,0.3,0.17943922741634674
-2025-03-08 06:37:19,Cyclone Alfred downgraded as millions of Australians stay indoors,other,0.0232798736542463,0.3,0.17928597998648874
-2025-03-08 06:32:28,Happy Women’s Day 2025: 12 financial planning tips for every woman,other,0.8876692987978458,0.3,0.17907682530271926
-2025-03-08 06:31:22,International women’s day: 4 financial tips every woman should know for smart fund allocation,other,0.8329207301139832,0.3,0.17902942211387957
-2025-03-08 06:31:18,"AI, and Who’s on First",other,0.9093971829861404,0.3,0.1790265495966658
-2025-03-08 06:30:51,Who Remembers The JUN Akira Supra?,other,0.8687932752072811,0.3,0.17900716131096123
-2025-03-08 06:29:01,Kumar Vishwas’ daughter stuns in royal bridal look,other,0.2304861322045326,0.3,0.1789281936992902
-2025-03-08 06:26:45,"Lights, Metal Detectors, Gold Hunt: How 'Chhaava' Prompted A Digging Frenzy",gold,0.8731458224356174,0.5,0.2980510152901173
-2025-03-08 06:16:12,Greenland and Afghanistan: Frontiers in race for critical minerals,other,0.6742886155843735,0.3,0.17837711048098454
-2025-03-08 06:07:09,Mass blackouts as tropical storm nears Australian coast,other,0.0573949422687292,0.3,0.1779890067744777
-2025-03-08 06:00:39,Hands-On With The Holthinrichs Signature Lab Series And The Impressive Ornament Nouveau,other,0.2179995775222778,0.3,0.17771077940492644
-2025-03-08 06:00:01,"Malachy Clerkin: Cheltenham’s thrill is gone as the best stories are replaced by the betting, the betting, the betting",other,0.6824863534420729,0.3,0.17768369333519554
-2025-03-08 06:00:00,"Will Willie Mullins, with nothing left to prove, bow out after Cheltenham? Don’t bet on it",other,0.851780366152525,0.3,0.17768298059963972
-2025-03-08 06:00:00,Climate United Fund: A $7 billion boondoggle exposing the rot in climate spending,other,0.8130058646202087,0.3,0.17768298059963972
-2025-03-08 06:00:00,‘My betting policy these days is to slavishly follow Willie Mullins’ - Ivan Yates,other,0.8239434435963631,0.3,0.17768298059963972
-2025-03-08 06:00:00,“Cancer Decoded” on BrightU: Experts discuss how CURCUMIN can help treat cancer,other,-0.1024829745292663,0.3,0.17768298059963972
-2025-03-08 06:00:00,Carvill knows value of Kenmare’s Mozambique mine more than anyone. Is he ready to pay up?,other,0.8310987278819084,0.3,0.17768298059963972
-2025-03-08 05:59:13,Nita and Mukesh Ambani celebrate 40 years of togetherness: A look at her simple but radiant bridal look from 1985,other,0.5883907973766327,0.3,0.17764948525323204
-2025-03-08 05:41:37,IOC President Thomas Bach Optimistic For Olympics In “New World Order”,other,0.6792867928743362,0.3,0.17689857141924506
-2025-03-08 05:35:00,Katherine Ryan: ‘It’s always disarming for people that I just say what I think’,other,0.6335059199482203,0.3,0.17661708930785086
-2025-03-08 05:18:00,Project Sheela: International Women’s Day art trail highlights Ireland’s ‘open wounds’,other,0.4910043478012085,0.3,0.17589593788584326
+2025-03-08 10:15:50,1 dead and several injured as tropical low tracks west across Australian east coast,other,0.0392179600894451,0.3,0.12964423454205895
+2025-03-08 10:00:43,"PEPTIDES: Unlocking Muscle Growth, Fat Loss, Gut Healing, Longevity & The Truth About GLP-1 Drugs – “Best Of” Episode",other,0.7097397744655609,0.3,0.12917341722539807
+2025-03-08 10:00:00,The 2026 World Cup Legacy Could Be An Oversaturated U.S. Soccer Market,other,0.4493729267269373,0.3,0.12915113872916262
+2025-03-08 10:00:00,Beech leaf-mining weevils are small. But researchers say they shouldn't be underestimated,other,0.7970994897186756,0.3,0.12915113872916262
+2025-03-08 09:43:00,"Malaysian businesses enhance collaboration with Uzbek energy, mining sectors",other,-0.822879433631897,0.3,0.1286237971920926
+2025-03-08 09:37:00,Federica Brignone wins a World Cup giant slalom and extends overall lead. Mikaela Shiffrin skis out,interest_rate,0.2805331647396087,0.6,0.25687638238103305
+2025-03-08 09:34:50,"11,333 Shares in DRDGOLD Limited (NYSE:DRD) Bought by QRG Capital Management Inc.",gold,0.918767001479864,0.5,0.2139520544045025
+2025-03-08 09:14:27,Rare cyclone weakens to a tropical low weather system as it approaches the Australian east coast,other,0.0160508323460817,0.3,0.1277430136675745
+2025-03-08 09:08:52,Howard Marks on the future of investing: 6 Key takeaways for investors,war,0.8097921386361122,0.9,0.3827144132796878
+2025-03-08 09:06:24,"Women, Wealth and Worth: Debunking 3 investment myths",other,0.8358484134078026,0.3,0.12749575850461023
+2025-03-08 09:01:52,'Chhaava' starts a gold rush: How Vicky Kaushal's blockbuster triggered a treasure hunt in this sleepy Madhya Pradesh village,gold,0.7335107401013374,0.5,0.21226121367229506
+2025-03-08 09:00:26,Watch: 'Worst is yet to come' as ex-cyclone nears Australia,other,0.0982523970305919,0.3,0.12731280164673292
+2025-03-08 09:00:01,AI’s Eye-Popping Price Tags: The New Tech Gold Rush,gold,0.6638159900903702,0.5,0.21216672523565658
+2025-03-08 09:00:00,‘Dropping by $10’: Expert explains the real reason why Pepsi prices may be going up at your gas station,other,0.230510912835598,0.3,0.12729952450780901
+2025-03-08 09:00:00,NDP betting on these people and ridings to reverse its electoral fortunes,other,-0.4637086689472198,0.3,0.12729952450780901
+2025-03-08 08:58:14,Seo Kang Jun And Jin Ki Joo Share A Romantic Moment In The Rain On “Undercover High School”,other,0.746543824672699,0.3,0.12724540896199873
+2025-03-08 08:56:51,Robinhood Markets (NASDAQ:HOOD) Now Covered by Analysts at Cantor Fitzgerald,other,0.9263921938836576,0.3,0.12720305152796327
+2025-03-08 08:52:45,"16,764 Shares in ATRenew Inc. (NYSE:RERE) Acquired by QRG Capital Management Inc.",other,0.9153477475047112,0.3,0.1270775930245055
+2025-03-08 08:47:55,"Easy Cut Studio now works with Siser Romeo, Siser Juliet and LOKLiK vinyl cutter",other,0.8111373111605644,0.3,0.12692985369450746
+2025-03-08 08:44:49,CoreCommodity Natural Resources ETF (NASDAQ:CCNR) Trading 1.5% Higher – Here’s What Happened,other,0.6238653659820557,0.3,0.12683518716763936
+2025-03-08 08:43:06,"Oppenheimer Asset Management Inc. Buys Shares of 16,614 Sandstorm Gold Ltd. (NYSE:SAND)",gold,0.909473955631256,0.5,0.21130465780633007
+2025-03-08 08:38:28,Happy Women’s Day 2025: How women investors have evolved in the past few years,other,0.6747387796640396,0.3,0.12664149385341275
+2025-03-08 08:37:53,"Ever Upwards For AISC, But Distinct Regional Variations Are Emerging",war,0.8041748777031898,0.9,0.3798711460368957
+2025-03-08 08:35:11,Viral video: Chhaava sparks gold rush in Burhanpur. Hundreds of villagers dig holes near Asirgarh Fort in search of gold,gold,0.5582451596856117,0.5,0.21090243126318534
+2025-03-08 08:34:47,Alamos Gold Inc. (NYSE:AGI) Shares Sold by Bank of New York Mellon Corp,gold,0.9040774796158076,0.5,0.21088212857025293
+2025-03-08 08:32:49,FY2025 EPS Estimate for Capstone Copper Decreased by Analyst,other,0.0176205728203058,0.3,0.12646940125255055
+2025-03-08 08:32:48,Brokers Offer Predictions for Lundin Mining FY2025 Earnings,other,0.8971342220902443,0.3,0.1264688939508544
+2025-03-08 08:32:47,Short Interest in Northern Dynasty Minerals Ltd. (NYSEAMERICAN:NAK) Decreases By 12.0%,other,-0.007657915353775,0.3,0.12646838665119323
+2025-03-08 08:32:46,Raymond James Predicts Stronger Earnings for Lundin Mining,other,-0.9289634358137846,0.3,0.12646787935356696
+2025-03-08 08:31:00,Gorgeous Photos of Sheila Terry in the 1930s,other,0.8393442630767822,0.3,0.12641411734349545
+2025-03-08 08:30:46,Gold Fields (NYSE:GFI) Lowered to “Buy” Rating by StockNews.com,gold,0.2158383764326572,0.5,0.21067836401576293
+2025-03-08 08:30:06,CBI Files Case Against Gangs Smuggling Gold Days After Ranya Rao's Arrest,gold,0.2403874322772026,0.5,0.2106445632288997
+2025-03-08 08:22:55,Kinross Gold FY2025 EPS Estimate Lifted by Zacks Research,gold,0.4439042657613754,0.5,0.21028070358923967
+2025-03-08 08:17:30,Communities in line of ex-Tropical Cyclone Alfred's fire return to everyday life,other,0.8134560063481331,0.3,0.12600404831397996
+2025-03-08 08:13:43,"Gold price today: Gold prices remain flat around Rs 76,650/ 10 g, silver at Rs 97,260/kg",gold,0.1158163174986839,0.5,0.20981561091487588
+2025-03-08 08:06:23,'Ponman' OTT debut date out: When and where to stream Malayalam black comedy,other,0.906728805974126,0.3,0.1256673730541368
+2025-03-08 08:04:51,Barrick Gold (NYSE:GOLD) Upgraded by UBS Group to Buy Rating,gold,-0.6781409531831741,0.5,0.20936834289744852
+2025-03-08 08:00:00,Women in Iran fight for rights as economic crisis bites,crisis,0.7254247292876244,0.9,0.37642336953522604
+2025-03-08 07:58:43,YouTuber Nina Breaks Down Recalling Being Unable to Pay Rent after Hubby Buys Piece of Land,other,0.0310499332845211,0.3,0.12543570749352556
+2025-03-08 07:56:01,"XRP, ADA, SOL Fall Deeper Than Bitcoin as White House Crypto Summit Fails to Wow Traders",other,0.0060056895017623,0.3,0.12535422265280216
+2025-03-08 07:55:52,Alfred's approach was slow and suspenseful. Here's how it unfolded,other,0.8574073612689972,0.3,0.12534969726959302
+2025-03-08 07:52:44,Hudbay Minerals Q3 EPS Estimate Reduced by Raymond James,other,0.4470877908170223,0.3,0.12525520438277835
+2025-03-08 07:51:04,Olympiacos: Massive line outside the shop for the commemorative jersey – Watch the video,other,0.8823108412325382,0.3,0.12520497123398105
+2025-03-08 07:50:16,"Tropic Gold Premiere New Music Video For ""THE ANGELS ARE GONE""",gold,0.3795408606529236,0.5,0.20863477746475392
+2025-03-08 07:49:01,First Quantum Minerals Ltd. (TSE:FM) Receives C$21.57 Consensus PT from Analysts,other,-0.1495283246040344,0.3,0.1251432120891004
+2025-03-08 07:44:37,Gary Numan – The Fury / White Noise / Strange Charm / Machine + Soul (2025),other,0.8688764534890652,0.3,0.12501075871847275
+2025-03-08 07:38:02,IIFA 2025: Kartik-KJo's LOL Rehearsal Session Will Leave You In Splits,other,0.8039696514606476,0.3,0.12481284213023876
+2025-03-08 07:35:31,Runners retrace steps of 1908 Olympic marathon,other,0.8947622776031494,0.3,0.12473726569157594
+2025-03-08 07:34:55,Raymond James Analysts Reduce Earnings Estimates for IAMGOLD,gold,0.0226568775251507,0.5,0.20786542370763494
+2025-03-08 07:32:57,Ero Copper (NYSE:ERO) and Nitto Denko (OTCMKTS:NDEKY) Financial Comparison,other,0.8528668358922005,0.3,0.12466023486980578
+2025-03-08 07:32:57,Head-To-Head Comparison: Trevali Mining (OTCMKTS:TREVF) vs. American Lithium (NASDAQ:AMLI),other,0.1878089308738708,0.3,0.12466023486980578
+2025-03-08 07:31:43,New Hampshire Bitcoin Bill soars with 16-1 committee vote – Full house approval next?,other,-0.2065755128860473,0.3,0.12462323698223049
+2025-03-08 07:28:51,Berenberg Bank Reaffirms Buy Rating for Endeavour Mining (LON:EDV),other,0.2335330843925476,0.3,0.1245372843091109
+2025-03-08 07:26:00,"WoW Hotfixes - March 7, 2025",other,0.8970599174499512,0.3,0.12445189012650203
+2025-03-08 07:22:49,StockNews.com Begins Coverage on Golden Minerals (NYSE:AUMN),gold,0.8997440412640572,0.5,0.2072609625759448
+2025-03-08 07:22:47,Robinhood Markets (NASDAQ:HOOD) Stock Price Down 0.4% on Insider Selling,other,0.007147517055273,0.3,0.12435557989434755
+2025-03-08 07:20:54,Investors Buy Large Volume of Call Options on Barrick Gold (NYSE:GOLD),gold,0.4723300039768219,0.5,0.20716537599912332
+2025-03-08 07:18:53,Newmont Co. (TSE:NGT) Receives Average Recommendation of “Moderate Buy” from Analysts,other,-0.8788615465164185,0.3,0.12423890993382736
+2025-03-08 07:16:54,Raymond James Issues Negative Estimate for IAMGOLD Earnings,gold,0.036790756508708,0.5,0.2069660329461222
+2025-03-08 07:16:53,Kinross Gold Q1 EPS Estimate Increased by Zacks Research,gold,-0.7710655853152275,0.5,0.2069652027514782
+2025-03-08 07:13:00,"'Worse to come', warns Australian PM - as heavy rain and flooding batters east coast",war,0.0390016222372651,0.9,0.3721893446769449
+2025-03-08 07:13:00,"'Worse to come', warns Australian PM - as heavy rain and flooding batter east coast",war,0.0310538932681083,0.9,0.3721893446769449
+2025-03-08 06:59:05,Stellar AfricaGold Inc. (OTCMKTS:STLXF) Short Interest Down 13.0% in February,gold,0.0107170287519693,0.5,0.20608045315208845
+2025-03-08 06:56:55,Contrasting Osisko Gold Royalties (NYSE:OR) and Osisko Mining (OTCMKTS:OBNNF),gold,0.9071171581745148,0.5,0.2059730174450902
+2025-03-08 06:55:00,Q1 Earnings Estimate for OceanaGold Issued By Raymond James,gold,0.8858460076153278,0.5,0.20587802485502174
+2025-03-08 06:55:00,Q1 EPS Estimates for Kinross Gold Raised by Zacks Research,gold,0.8640228398144245,0.5,0.20587802485502174
+2025-03-08 06:55:00,Q1 EPS Estimates for Kinross Gold Reduced by Raymond James,gold,0.7589719034731388,0.5,0.20587802485502174
+2025-03-08 06:54:47,Raymond James Issues Pessimistic Forecast for AEM Earnings,other,0.0478618713095784,0.3,0.12352037359123123
+2025-03-08 06:53:55,"Cyclone Alfred weakens but dangerous winds, flooding continue",other,0.074382490478456,0.3,0.1234946116627644
+2025-03-08 06:52:43,Agnico Eagle Mines (TSE:AEM) Price Target Raised to C$105.00 at Royal Bank of Canada,other,-0.8823009207844734,0.3,0.12345895017028025
+2025-03-08 06:51:41,Hong Kong Tycoons Rescue Embattled Star With Brisbane Casino Deal,other,0.5137934535741806,0.3,0.12342824991484638
+2025-03-08 06:45:52,Vicky Kaushal's 'Chhaava' sends locals on treasure hunt for Mughals' looted Gold around Asirgarh Fort - WATCH,gold,0.7096352726221085,0.5,0.2054259659442737
+2025-03-08 06:45:22,"Our favorite tools, Hyatt and Alaska wins to enjoy now, and more [Week in Review]",other,0.8770285211503506,0.3,0.12324074812261022
+2025-03-08 06:43:22,"PayPal honey extension has again ""featured"" flag in Chrome web store",other,0.5289670675992966,0.3,0.12318144019144381
+2025-03-08 06:40:52,Shaping the Century: 25 brilliant Irish women in 2025,other,0.6873267441987991,0.3,0.12310734541184565
+2025-03-08 06:37:19,Cyclone Alfred downgraded as millions of Australians stay indoors,other,0.0232798736542463,0.3,0.1230022073963033
+2025-03-08 06:32:28,Happy Women’s Day 2025: 12 financial planning tips for every woman,other,0.8876692987978458,0.3,0.1228587132547488
+2025-03-08 06:31:22,International women’s day: 4 financial tips every woman should know for smart fund allocation,other,0.8329207301139832,0.3,0.12282619148776319
+2025-03-08 06:31:18,"AI, and Who’s on First",other,0.9093971829861404,0.3,0.12282422074828817
+2025-03-08 06:30:51,Who Remembers The JUN Akira Supra?,other,0.8687932752072811,0.3,0.12281091908387765
+2025-03-08 06:29:01,Kumar Vishwas’ daughter stuns in royal bridal look,other,0.2304861322045326,0.3,0.12275674200573086
+2025-03-08 06:26:45,"Lights, Metal Detectors, Gold Hunt: How 'Chhaava' Prompted A Digging Frenzy",gold,0.8731458224356174,0.5,0.20448298746035024
+2025-03-08 06:16:12,Greenland and Afghanistan: Frontiers in race for critical minerals,other,0.6742886155843735,0.3,0.12237866195554645
+2025-03-08 06:07:09,Mass blackouts as tropical storm nears Australian coast,other,0.0573949422687292,0.3,0.12211239678186903
+2025-03-08 06:00:39,Hands-On With The Holthinrichs Signature Lab Series And The Impressive Ornament Nouveau,other,0.2179995775222778,0.3,0.12192151414500332
+2025-03-08 06:00:01,"Malachy Clerkin: Cheltenham’s thrill is gone as the best stories are replaced by the betting, the betting, the betting",other,0.6824863534420729,0.3,0.12190293128444255
+2025-03-08 06:00:00,"Will Willie Mullins, with nothing left to prove, bow out after Cheltenham? Don’t bet on it",other,0.851780366152525,0.3,0.1219024423000464
+2025-03-08 06:00:00,Climate United Fund: A $7 billion boondoggle exposing the rot in climate spending,other,0.8130058646202087,0.3,0.1219024423000464
+2025-03-08 06:00:00,‘My betting policy these days is to slavishly follow Willie Mullins’ - Ivan Yates,other,0.8239434435963631,0.3,0.1219024423000464
+2025-03-08 06:00:00,“Cancer Decoded” on BrightU: Experts discuss how CURCUMIN can help treat cancer,other,-0.1024829745292663,0.3,0.1219024423000464
+2025-03-08 06:00:00,Carvill knows value of Kenmare’s Mozambique mine more than anyone. Is he ready to pay up?,other,0.8310987278819084,0.3,0.1219024423000464
+2025-03-08 05:59:13,Nita and Mukesh Ambani celebrate 40 years of togetherness: A look at her simple but radiant bridal look from 1985,other,0.5883907973766327,0.3,0.12187946224580037
+2025-03-08 05:41:37,IOC President Thomas Bach Optimistic For Olympics In “New World Order”,other,0.6792867928743362,0.3,0.12136428499015674
+2025-03-08 05:35:00,Katherine Ryan: ‘It’s always disarming for people that I just say what I think’,other,0.6335059199482203,0.3,0.12117116938208372
+2025-03-08 05:18:00,Project Sheela: International Women’s Day art trail highlights Ireland’s ‘open wounds’,other,0.4910043478012085,0.3,0.12067641113729176
+2025-03-08 11:12:56,Is Barrick Gold Corporation (GOLD) the Best Cash-Rich Undervalued Stock to Invest In?,gold,0.6274998039007187,0.5,0.21906363774571352
+2025-03-08 11:09:04,Disneyland’s 70th Anniversary Extravaganza,other,0.5900464951992035,0.3,0.1313159212969101
+2025-03-08 11:08:08,Trump Backs Crypto at Historic White House Summit – Here Are the Best Altcoins to Invest in Now,other,0.8733902648091316,0.3,0.13128642697895054
+2025-03-08 11:00:49,The Cofounder of Google Has a Secret New AI Startup,other,0.8768142964690924,0.3,0.13105544199733288
+2025-03-08 11:00:00,The New Literalism Plaguing Today’s Biggest Movies,other,0.7199779897928238,0.3,0.13102968529954087
+2025-03-08 11:00:00,Trump is punishing South Africa for trying to move past apartheid,other,0.0977769345045089,0.3,0.13102968529954087
+2025-03-08 11:00:00,"LSU's Ethan Frey is healthy again and ready to aid the Tigers' deep, versatile lineup",other,-0.6811984926462173,0.3,0.13102968529954087
+2025-03-08 11:00:00,The Best Weekend Sales,other,0.6487647294998169,0.3,0.13102968529954087
+2025-03-08 11:00:00,The Country’s Most Famous Houseplant Is Missing. What Did Trump Do With It?,other,0.3938024323433637,0.3,0.13102968529954087
+2025-03-08 11:00:00,"The Caribbean’s Gold Medal Rums, According To The Top Rum Competitions",gold,0.7788270562887192,0.5,0.2183828088325681
+2025-03-08 10:50:03,"Gold heads for weekly gain on safe-haven demand, slow US job growth",gold,-0.4571775868535042,0.5,0.21786046725428612
+2025-03-08 10:49:34,Olympic swimmer Daniel Wiffen reveals the surprising place his medals are stored,other,0.7287628948688507,0.3,0.13070107543247816
+2025-03-08 10:47:50,What Is UAE's Involvement In War-Torn Sudan?,war,0.7436518706381321,0.9,0.39193968595853573
+2025-03-08 12:09:01,Villagers in Madhya Pradesh dig for rumoured treasure after watching THIS recent Bollywood film,other,0.7990593239665031,0.3,0.13322435214925277
+2025-03-08 12:07:21,Price targets Mayer or Ryan - and a fight in Wales,other,0.2230423390865326,0.3,0.13317092300243277
+2025-03-08 12:01:00,The household item turning runners into world record holders,other,0.5214245617389679,0.3,0.1329675542211744
+2025-03-08 12:00:38,Bibi Van Der Velden Celebrates 20th Anniversary In Sparkling Style,other,0.3409016132354736,0.3,0.13295582063083036
+2025-03-08 12:00:00,"Got £21,000 to spend on ""world's most exclusive"" bike build at a luxury Girona lodge? Stephen Roche wants to hear from you, plus get waxed at US Specialized stores, Brompton C Line goes 12-speed + more",other,0.6151217520236969,0.3,0.13293555595898102
+2025-03-08 12:00:00,Are We Suddenly Close To A Recession? Here's What The Data Actually Shows.,other,0.5962617173790932,0.3,0.13293555595898102
+2025-03-08 12:00:00,Trump Is Nero While Washington Burns,other,0.3965374529361725,0.3,0.13293555595898102
+2025-03-08 11:55:40,Ex-Cyclone Alfred: One dead and mass blackouts after tropical low hits Australia,other,0.0530523313209414,0.3,0.13279698578015448
+2025-03-08 11:41:03,Polo Ralph Lauren Brings American Style to Paris Fashion Week,other,0.774804100394249,0.3,0.1323306423537575
+2025-03-08 11:30:24,Kumar Vishwas’ daughter Agrata looks like a vision in red and gold on her wedding day,gold,0.7984977215528488,0.5,0.2199864778639566
+2025-03-08 13:15:50,Shunyata Research Theta Interconnects and Speaker Cables,other,0.8639572486281395,0.3,0.13538407517514267
+2025-03-08 13:12:45,White House Crypto Summit: Trump’s Bitcoin Reserve Sparks Market Frenzy,other,0.3915611505508423,0.3,0.1352836459984927
+2025-03-08 13:03:48,arb-tehran-finance 0.0.22,other,0.855010949075222,0.3,0.13499255173593178
+2025-03-08 13:01:34,"Arabic Independent Music Archive, Arabic Illuminated Manuscripts, Google Vids Education Film Festival, More: Saturday ResearchBuzz, March 8, 2025",other,0.9074175953865052,0.3,0.1349200113913087
+2025-03-08 13:00:00,Cooler Master MWE Gold 850 V3 power supply review,gold,0.7529973164200783,0.5,0.22478191357585048
+2025-03-08 13:00:00,UFC 313 predictions,other,0.8753481656312943,0.3,0.1348691481455103
+2025-03-08 12:59:00,Pile into Persian rugs: Peter Linden collection at Adam’s,other,0.8684685304760933,0.3,0.13483669227016962
+2025-03-08 12:54:47,ClickZ,other,0.7968888506293297,0.3,0.13469992254293914
+2025-03-08 12:52:55,How to protect your retirement savings from devastating sequence of returns risk,other,0.8572565950453281,0.3,0.13463942056969533
+2025-03-08 12:45:49,Saturday: Hili dialogue,other,0.9089332763105632,0.3,0.13440954514345835
+2025-03-08 12:44:45,Grand National favourite added to Gold Cup line-up,gold,-0.6147603839635849,0.5,0.22395840632583255
+2025-03-08 12:29:23,Johannes Hoesflot Klaebo wins all 6 gold medals at cross-country skiing world championships,gold,0.5717497915029526,0.5,0.22313165068862187
+2025-03-08 12:23:45,"Godfather of geopolitics? Viral meme casts China as Don Corleone amid Donald Trump’s wild expansion claims to Canada, Panama and Greenland",other,0.8160080276429653,0.3,0.13369759910412665
+2025-03-08 14:00:10,"Report: Lone Sane Voice at CNN, Scott Jennings, Set for Major Pay Day",other,0.7347530871629715,0.3,0.13683635384136958
+2025-03-08 14:00:00,"Nvidia stock nosedives, Bitcoin bleeds, and the Trump bump is over: Markets news roundup",other,0.6832596585154533,0.3,0.13683086507802525
+2025-03-08 13:59:11,"Kimberley Bos slides to gold at Lake Placid, becomes 1st Dutch skeleton athlete to win world title",gold,0.514173224568367,0.5,0.22800662219991927
+2025-03-08 13:57:57,"Trump's 'Ludicrous' Gold Card Visa Program Fuels Oligarchy Rhetoric, Scholar Argues (Exclusive)",gold,0.6386532448232174,0.5,0.22793895215755663
+2025-03-08 13:50:49,One dead and 36 injured as tropical low tracks west across Australian east coast,other,0.0374329313635826,0.3,0.13652877424826432
+2025-03-08 13:50:08,Klaebo notches first six-gold cross-country sweep,gold,0.3707549571990967,0.5,0.2275105371644274
+2025-03-08 13:50:04,John Dumelo: Ibrahim Mahama Attends Deputy Agric Minister's Late Father's Funeral Service,other,0.8948357552289963,0.3,0.13650413206223633
+2025-03-08 13:49:05,The Music Machine: Alan Jones’s Top Ten Disco Movies,other,0.8673049509525299,0.3,0.13647183015672795
+2025-03-08 13:42:17,Scott Bessent headline quote from cnbc appearance.,other,0.8748098481446505,0.3,0.13624866336627386
+2025-03-08 13:31:55,"Apple Watch Series 10 Prices Slashed To Lowest-Ever, Right Now",other,0.0152984438464045,0.3,0.13590914545818425
+2025-03-08 13:30:00,The Fifth Floor: Russia’s gymnastic drama,other,0.907407782971859,0.3,0.13584646558923244
+2025-03-08 13:29:14,"Swiss sweep again as Von Allmen beats Odermatt in World Cup downhill, takes title race to U.S. finale",other,0.0096626579761505,0.3,0.1358214017364415
+2025-03-08 13:26:15,Trump is forcing a generational shift in GOP foreign policy. Here's how Republicans are responding,other,0.8572932742536068,0.3,0.1357239146578431
+2025-03-08 13:25:41,The Crypto Summit Was Just a Trump-Thanking Contest,other,0.7516748495399952,0.3,0.13570540546831486
+2025-03-08 13:23:59,Ireland’s Orla Comerford wins European Indoor Championships gold medal,gold,0.4454623758792877,0.5,0.22608315507227877
+2025-03-08 13:20:00,The Final Run Of Justin Gaethje,other,0.8052416294813156,0.3,0.1355199087377261
+2025-03-08 15:16:07,Donald Trump’s Scottish golf resort vandalised by pro-Palestine group,other,0.1099089309573173,0.3,0.13936063427913123
+2025-03-08 15:00:17,"Colorado state basketball tournament: Class 6A Great 8 live coverage, results",other,0.901899579912424,0.3,0.13883058259200184
+2025-03-08 15:00:00,"Northwestern Morocco was inhabited long before the Phoenicians arrived, 4,200-year-old settlement reveals",other,0.8569416217505932,0.3,0.13882111584037624
+2025-03-08 15:00:00,"Lauren Makler, Alysia Montaño, Maria Sharapova, And More Are Leveling the Playing Field For Female Athletes",other,0.8192455694079399,0.3,0.13882111584037624
+2025-03-08 14:52:54,"Scathing audit finds L.A. homeless spending lacks oversight, accountability",other,0.1156350504606962,0.3,0.138584100833631
+2025-03-08 14:42:29,A Golden Buying Opportunity,gold,-0.0242596268653869,0.5,0.23039516620484846
+2025-03-08 14:42:22,"Overall World Cup leader Brignone captures giant slalom gold, Shiffrin skis out in Sweden",gold,0.4745491296052933,0.5,0.2303886970577144
+2025-03-08 14:29:50,"Costco - Tom Ford Beau De Jour Eau de Parfum, 3.4 fl oz $129.99",other,0.8380209431052208,0.3,0.13781686961588052
+2025-03-08 14:17:33,Bullion Cues: Resistance ahead,gold,0.6753550469875336,0.5,0.2290167376487668
+2025-03-08 16:15:39,WWE Star Addresses Decision To Return To The Company After AEW Run,other,0.8800217323005199,0.3,0.14137180224327928
+2025-03-08 16:13:42,This AMEX Representative Saved My Membership Rewards Points,war,-0.5026193112134933,0.9,0.42391640826472354
+2025-03-08 16:12:07,Pokémon TCG Value Watch: Stellar Crown in February 2025,other,0.56448794901371,0.3,0.1412516323344054
+2025-03-08 16:07:19,Indian Wells BNP Paribas Open Celebrates 15 Years Of Equal Pay On International Women’s Day,other,0.4518456757068634,0.3,0.14108854627024434
+2025-03-08 16:01:02,40 Home Decor Products That’ll Give Your Home A Touch Of ~Luxury~,other,0.2414401471614837,0.3,0.14087534661767348
+2025-03-08 16:00:00,‘Shocked’ Scheana Shay couldn’t stop watching viral Lady Gaga ‘Vanderpump Rules’ clip,other,0.6923277378082275,0.3,0.14084031546667528
+2025-03-08 16:00:00,SXSW Doc ‘Take No Prisoner’ Follows America’s Top Hostage Negotiator in Battle to Free L.A. Public Defender From Venezuelan Prison,other,0.7813524380326271,0.3,0.14084031546667528
+2025-03-08 16:00:00,"UFC 313 Paths to Victory: How do Alex Pereira, Magomed Ankalaev leave Vegas with UFC gold?",gold,0.8644139058887959,0.5,0.23473385911112546
+2025-03-08 16:00:00,Longevity: Inside the scientific quest to reduce human ageing,other,0.7833412438631058,0.3,0.14084031546667528
+2025-03-08 16:00:00,30 Notable ‘80s Female Singers And Vocalists,other,0.8179969415068626,0.3,0.14084031546667528
+2025-03-08 16:00:00,Skip the Spring Break Airport Security Lines With Free TSA PreCheck,other,0.8909206539392471,0.3,0.14084031546667528
+2025-03-08 15:45:41,"Whites, Blacks & Culture",other,0.8896488510072231,0.3,0.1403558599888249
+2025-03-08 15:34:22,Trump’s Diplomatic Pincer Crushes Zelenskyy’s Delusions and Putin’s Ambitions,other,0.1405348554253578,0.3,0.13997409970258642
+2025-03-08 15:30:53,D&D: Five Card-Based Magic Items For When Your ‘D&D’ Characters Want to Have Magic Cards,other,0.9060535728931428,0.3,0.13985680087857638
+2025-03-08 15:30:02,A Lot More Ruin,other,0.7314928323030472,0.3,0.13982819264343327
+2025-03-08 15:30:00,How I’m Styling 2025’s Hottest Spring/Summer Trends,other,0.7660259008407593,0.3,0.13982707087111015
+2025-03-08 15:28:06,Blake Lively Wears Two Latex Looks by Reneé Masoomian at the SXSW Premiere of ‘Another Simple Favor’,other,0.814529687166214,0.3,0.1397631447225129
+2025-03-08 15:22:30,Barack and Michelle Obama’s $18M Hawaii Mansion Nears Completion Amid Divorce Rumors,other,0.3224480636417866,0.3,0.1395749007717584
+2025-03-08 15:18:56,Oil’s Bearish Lurch Has Speculators Betting Worse Is Yet to Come,other,-0.0059039816260337,0.3,0.1394551394899355
+2025-03-08 17:12:34,Canadian snowboard cross racer Eliot Grondin wins World Cup bronze despite crash in final,crisis,-0.1927597820758819,0.9,0.429965118438303
+2025-03-08 17:11:00,"Japanese telecom giant NTT suffered a data breach that impacted 18,000 companies",other,0.0143357617780566,0.3,0.14326767556092107
+2025-03-08 17:10:35,David Sacks: 'We're Creating a Digital Fort Knox',other,0.6837137788534164,0.3,0.14325330915376253
+2025-03-08 17:08:21,CT 2025: Will Rohit end half-century drought in ICC finals; Will Virat join Ganguly following a century in title clash?,other,0.7721065804362297,0.3,0.14317632976281996
+2025-03-08 17:07:56,DC Multiverse Batman (Justice Lords) Gold Label Target Exclusive Figure Preview,gold,0.7755617648363113,0.5,0.2386032875258583
+2025-03-08 17:05:55,"Goldsmith Anaïs C. Creates Chic, Elegant Jewels For Global Clientele",gold,0.7825113907456398,0.5,0.23848750630483148
+2025-03-08 17:05:26,"Wall Street waits with baited breath to see if Trumps bullish ""image"" pays off, with picture showing what his ""bullish"" image actually looks like [Amusing]",other,0.8693569898605347,0.3,0.14307585926027225
+2025-03-08 17:04:58,"Three Members Of Museum Heist Crew Found Guilty Of Conspiracy, Theft Of Major Artwork, And Concealment/Disposal Of Major Artwork",other,0.0759505489841103,0.3,0.14305979052380374
+2025-03-08 16:49:11,RESULTS: Crankworx Rotorua Maxxis Slopestyle,other,0.8181113228201866,0.3,0.142517384284167
+2025-03-08 16:44:13,Anna Kendrick Puts a Sleek Spin on Pinstripes in Tailored LaQuan Smith Look at the SXSW Premiere of ‘Another Simple Favor’,other,0.7786218076944351,0.3,0.1423471267704749
+2025-03-08 16:43:58,How institutions have lost money subscribing to QIPs,other,0.2624447364360094,0.3,0.14233856214015572
+2025-03-08 16:40:26,"NASA shared a date for when £10,000,000,000,000,000,000 asteroid could be brought back to Earth",other,0.8686836808919907,0.3,0.14221757045885716
+2025-03-08 16:39:07,"Top 30 NFL free agents of 2025: Sam Darnold, Chris Godwin headline list",other,0.8816648907959461,0.3,0.14217251024387878
+2025-03-08 16:37:07,WWE SmackDown Delivers Perfection With LA Knight US Title Win,other,0.2696831524372101,0.3,0.14210409166009255
+2025-03-08 16:36:00,"Nifty IT, TCS, Infosys, HCLTech, Wipro: Where the hangover is longer than the party",other,0.858445517718792,0.3,0.14206590560890098
+2025-03-08 16:36:00,"TCS, Infosys, HCLTech, Wipro et al: Indian IT stocks’ tryst with mean reversion!",other,0.6095862835645676,0.3,0.14206590560890098
+2025-03-08 16:36:00,"TCS, Infosys, HCLTech, Wipro et al: IT’s not Happy Hours yet!",other,0.8264727629721165,0.3,0.14206590560890098
+2025-03-08 16:28:59,"Haryana’s daughters shine at 42nd senior national rowing championship, urge government support for better training facilities",other,-0.6690847277641296,0.3,0.14182619512513964
+2025-03-08 18:07:04,"2025 World Series betting, predictions, odds, best bets: Top longshot MLB futures picks include Red Sox, Cubs",other,0.8545404076576233,0.3,0.14521401859180272
+2025-03-08 18:03:01,Berwick College gold rush,gold,0.7114830911159515,0.5,0.24178756983331004
+2025-03-08 18:01:00,The forgotten story of the woman who invented the dishwasher,other,0.8463750742375851,0.3,0.1450021460717776
+2025-03-08 18:00:00,30 Notable Female Singers Of The ‘90s,other,0.7371622994542122,0.3,0.14496725171942385
+2025-03-08 17:59:58,Bengaluru smuggling racket: : CBI steps in to probe Ranya Rao case,other,0.1716858446598053,0.3,0.1449660887189755
+2025-03-08 17:59:51,Gold smuggling racket: Can actor Ranya Rao escape by paying fine?,gold,0.564109206199646,0.5,0.24160336381813494
+2025-03-08 17:57:50,Bruins CEO Charlie Jacobs throws support behind Came Neely and Don Sweeney,other,0.6542701125144958,0.3,0.14489167609377937
+2025-03-08 17:51:09,Euro 1982 Porsche 928S 5-Speed,other,0.7555171698331833,0.3,0.14465880247432067
+2025-03-08 17:43:05,Visually Impaired Man Arrested In Bengaluru For Smuggling Gold Worth 3 Crores,gold,0.2022506855428218,0.5,0.24063037754603364
+2025-03-08 17:36:46,Everton at Wolves: Opposition Analysis | Blues Will Continue Impressive Form,other,-0.6246362179517746,0.3,0.1441588992970025
+2025-03-08 17:30:00,Fire Force Season 3 Hypes Major Showdown With New Promo,other,0.4405766129493713,0.3,0.14392431679094173
+2025-03-08 19:13:38,Trump Creates U.S. Strategic Hawk Tuah Coin Reserve,other,0.8373256586492062,0.3,0.14755922941285476
+2025-03-08 19:10:58,"Interview: President Donald Trump talks reconciliation, health care, Israel hostage negotiations, and more with the Washington Reporter",other,0.8200252428650856,0.3,0.14746455584899693
+2025-03-08 19:10:03,Noir Kei Ninomiya Fall 2025 Ready-to-Wear: Beyond the Spectrum,other,0.8240280896425247,0.3,0.1474320258422464
+2025-03-08 19:09:13,New Balance Two Wxy V5 Nb 103 White / Gold Metallic,gold,0.7336190044879913,0.5,0.24567076555993422
+2025-03-08 19:09:13,Puma Mostro Og Gold Moon / Silver,gold,0.7992160394787788,0.5,0.24567076555993422
+2025-03-08 19:09:13,Nike Ja 2 Blue Beyond / Celestial Gold,gold,0.7943964973092079,0.5,0.24567076555993422
+2025-03-08 19:08:09,Upgrade Your G90 or G99 M5: Carbon Ceramic Brakes Now a Retrofit Option,other,0.8048911914229393,0.3,0.14736462285988206
+2025-03-08 19:00:11,James Le Gros Spent Two Years Figuring Out His Severance Character,other,0.7341742590069771,0.3,0.147082338661598
+2025-03-08 19:00:01,"Coin Collector Buys Storage Unit for $50, 'Shaking' at What's Hidden Inside",other,0.8108815625309944,0.3,0.14707643891254463
+2025-03-08 18:59:46,2026 Winter Olympic Hopeful: US Freestyle Skier Alex Hall,other,0.8328978940844536,0.3,0.14706758973268036
+2025-03-08 18:57:35,Man gets six years for scamming Highlands Ranch woman out of life savings,other,0.2410528399050235,0.3,0.14699032952116986
+2025-03-08 18:57:12,"Trump Blasts Biden Administration for Bitcoin Sales, Pledges to ‘Never Sell’",other,0.8316446989774704,0.3,0.1469767689404331
+2025-03-08 18:55:11,This small NJ town was crowned one of the most charming in America,other,-0.1637034714221954,0.3,0.1469054490942275
+2025-03-08 18:55:00,"KunstlerCast 420 — Tom Luongo of Gold, Goats and Guns, Talkin' Europe, Russia, and America in a Dangerous Year",gold,0.8346068784594536,0.5,0.24483161198029893
+2025-03-08 18:52:47,Harry Potter to How to Train Your Dragon: Behind Epic Universe's Attractions,other,0.8680354617536068,0.3,0.14682061768198493
+2025-03-08 18:45:00,Rotten Tomatoes Says This Is The Best John Grisham Movie Adaptation,other,0.7084514051675797,0.3,0.14654584159152553
+2025-03-08 18:41:46,Nike Combined Two of Its Most Iconic Air Max Sneakers for New Oregon Ducks Shoes,other,0.2936022579669952,0.3,0.14643184601950596
+2025-03-08 18:38:56,"Bivol’s X Post Reveals Intent: Avoiding Benavidez, Pursuing Beterbiev Trilogy to Secure Lucrative Canelo Fight",other,0.7672515362501144,0.3,0.14633202589343872
+2025-03-08 18:27:07,Live: Brisbane lashed with strong winds as ex-tropical cyclone Alfred moves inland,other,-0.0637229532003402,0.3,0.14591645040380022
+2025-03-08 18:27:02,Canada earns bronze at wheelchair curling worlds with win over Slovakia,other,-0.7510458678007126,0.3,0.14591352388291082
+2025-03-08 18:27:02,Canada earns bronze at wheelchair curling worlds and spot at 2026 Paralympics,other,-0.3844168782234192,0.3,0.14591352388291082
+2025-03-08 18:23:26,"KIWG 2025: Army, Ladakh set to renew rivalry as second leg commences in Gulmarg",other,-0.78281120210886,0.3,0.14578715420170277
+2025-03-08 20:11:41,Sambhaji film drives gold rush near fort in MP,gold,0.401605561375618,0.5,0.24939214125490822
+2025-03-08 20:08:40,Germans hold top 3 spots midway through 2-man world bobsleigh championship,other,0.3934799432754516,0.3,0.1495266830427676
+2025-03-08 20:07:28,"Points And Miles Required Reading, Volume III",other,0.910426227375865,0.3,0.1494835042788384
+2025-03-08 20:06:45,Some Things are Worth Losing for the Greater Things We Gain,other,0.8094324469566345,0.3,0.14945772290865508
+2025-03-08 20:00:00,Editor’s Letter: Inside Robb Report’s 2025 Spring Style Issue,other,0.9004444442689419,0.3,0.1492151164348631
+2025-03-08 20:00:00,We went blind after using weight-loss drugs like Ozempic and Mounjaro,other,0.7842301428318024,0.3,0.1492151164348631
+2025-03-08 19:59:04,"Ski jumping-Slovenia's Prevc family win more gold, Norwegians disqualified over suits",gold,0.2739124298095703,0.5,0.24863600308967526
+2025-03-08 19:55:00,IOC’s Bach sees ‘new world order’ ahead of LA Olympics and says Donald Trump will ‘fully support’ games,other,0.447463721036911,0.3,0.1490356618679077
+2025-03-08 19:51:54,Why Harmony Gold Mining Company Limited (HMY) Went Up on Friday,gold,-0.14985391497612,0.5,0.24820751406474237
+2025-03-08 19:50:37,1970 Honda CB750 at No Reserve,other,0.4116934835910797,0.3,0.1488785175762364
+2025-03-08 19:47:54,Horse of the Year: Hastings rider Julie Davey bags the win of her dreams in Olympic Cup,other,-0.3654015064239502,0.3,0.148781207146167
+2025-03-08 19:39:49,This Week in Bitcoin: Trump Tariffs and Reserve Plans Rock the Markets as ETFs Bleed,other,0.7973738759756088,0.3,0.14849203986232887
+2025-03-08 19:29:02,Bank loan against spurious gold: CB files FIR against 15 accused,gold,-0.0086999535560607,0.5,0.24684526585433858
+2025-03-08 19:22:03,Icon-Inspired Guitar Designs - Gibson Custom Has Introduced the Eric Clapton 1958 Les Paul Custom (TrendHunter.com),other,0.7941679209470749,0.3,0.14785844170214615
+2025-03-08 19:21:02,Storm-weary residents cautiously hopeful in wake of ex-Tropical Cyclone Alfred,other,0.1000221893191337,0.3,0.1478222670344273
+2025-03-08 19:20:31,"California man charged after Lego larceny worth $25,000",other,0.4129188917577266,0.3,0.14780388657877627
+2025-03-08 21:11:51,GB's Azu storms to 60m gold as team-mate Robertson takes bronze,gold,0.4217677414417267,0.5,0.2530297829804264
+2025-03-08 21:04:00,Almost indestructible memory card launched; Lexar's Armor SD steel cards are water resistant and can survive a 16-feet drop,other,-0.2693175375461578,0.3,0.15153130994555009
+2025-03-08 21:01:55,GB's Azu claims 60m gold as Robertson wins bronze,gold,0.5255339592695236,0.5,0.25242558316022884
+2025-03-08 20:56:52,The Curious Case Of China’s Chip Surplus,other,0.7303005754947662,0.3,0.1512713807160049
+2025-03-08 20:56:36,"Cyclone Alfred downgraded but dangerous weather threat looms as southeast Queensland, northern NSW smashed",other,0.078797286376357,0.3,0.15126167238578678
+2025-03-08 20:43:22,Ex-Tropical Cyclone Alfred gouges 500km of coastline,other,0.1248362334445118,0.3,0.15078067833570724
+2025-03-08 20:33:38,Warhammer 40K: Space Marine 2 Is Cheaper Than Ever Before for Today Only,war,0.1765398383140564,0.9,0.4512836274504994
+2025-03-08 20:33:05,Singing Machine Carpool Karaoke Mic 2.0 Wireless & Bluetooth Microphone with Voice Changing Sound Effects (Rose Gold) $9.99 + Free Shipping w/ Prime or on $35+ (0 replies),gold,0.6910693347454071,0.5,0.2506799411956174
+2025-03-08 20:30:02,"Realme Narzo 80x's RAM, storage, and color options surface",other,0.8165648356080055,0.3,0.15029759644172166
+2025-03-08 20:28:31,Zuby Ejiofor's buzzer-beater in OT lifts No. 6 St. John's over No. 20 Marquette,other,0.6159703284502029,0.3,0.15024274400958715
+2025-03-08 20:23:12,'Superheroes' at the World Winter Games: Australia's largest ever team out to make history,other,0.6119348257780075,0.3,0.1500506171508927
+2025-03-08 20:22:40,"De La Hoya: Garcia Will KO Romero, Haney’s ‘Glass Jaw’ Will Be Exposed by Ramirez on May 2nd Card",other,0.9049819558858871,0.3,0.1500313578013937
+2025-03-08 22:11:13,Nick Nurse Raves About Rare Bright Spot From 76ers' Season,other,0.03335702419281,0.3,0.15400263542023604
+2025-03-08 22:11:07,Isles icon Ken Morrow tells The Post what it was like to live the real ‘Miracle’ — and what the movie could’ve done better,other,0.628995269536972,0.3,0.15399892898940323
+2025-03-08 22:08:58,From Olympic glory to FBI's most wanted the shocking fall of Ryan Wedding,other,0.7146993428468704,0.3,0.15391926229913402
+2025-03-08 22:00:19,"MSNBC’s Nicolle Wallace Has Been Dropping in Ratings for Months, Now it Could Get Worse",other,0.0124129196628928,0.3,0.15359915906296265
+2025-03-08 22:00:00,"Commentary: Even with US$5 million price tag, Trump’s ‘gold card’ visas won’t cut national debt",gold,-0.7104664966464043,0.5,0.25597908847903944
+2025-03-08 21:43:03,'This time last week I was eating cheesecake in Scarborough',other,0.7868591658771038,0.3,0.15296217548545366
+2025-03-08 21:42:20,Akira ransomware gang used an unsecured webcam to bypass EDR,war,0.7715186960995197,0.9,0.4588073824500186
+2025-03-08 21:42:04,Ultra-Luxurious Eyewear Collections - Christian Louboutin Debuts Its First Eyewear Collection (TrendHunter.com),other,0.7003437727689743,0.3,0.15292597900067156
+2025-03-08 21:40:00,The 10 Best R-Rated Rom-Coms,other,0.1866026520729065,0.3,0.15284993294843421
+2025-03-08 21:36:20,"Ayumu Hirano, the Olympic champion snowboarder, has a new, more important title: dad",other,0.7770524397492409,0.3,0.15271510558482845
+2025-03-08 23:12:13,'Biden Refrigerators': Stacey Abrams-linked Group Got $2 Billion in 'Gold Bars' Scheme to Greenwash Home Appliances,gold,-0.5562354028224945,0.5,0.26046710622140906
+2025-03-08 23:05:00,"On Japan's top foodie site, imperfection is gold",gold,0.8672569245100021,0.5,0.2600150989718023
+2025-03-08 23:00:00,Mexican Billionaire Salinas Says He Has 70% Bitcoin-Related Exposure,other,0.8769175745546818,0.3,0.15582143403478144
+2025-03-08 23:00:00,A hockey legacy rekindled 50 years later,other,0.4145952463150024,0.3,0.15582143403478144
+2025-03-08 23:00:00,How Madison de Rozario almost quit before winning Paralympic gold,gold,0.8316531851887703,0.5,0.2597023900579691
+2025-03-08 22:52:26,Gold price forecast update 07-03-2025,gold,0.9175196141004562,0.5,0.25922987230288586
+2025-03-08 22:50:28,Harry Potter Snape Casting Reveals a Major Issue (And Fans Are Worried),other,0.0567110087722539,0.3,0.1554643200881732
+2025-03-08 22:47:44,"New-look Bruins beat Lightning, 4-0",other,-0.2805160582065582,0.3,0.1553620818255486
+2025-03-08 22:47:00,Govt vows push for gender equality,other,0.5074742585420609,0.3,0.15533466348877645
+2025-03-08 22:27:00,Lisandro Damián Nicanor Pérez Meyer: Bahía Blanca floods - Mother nature says: no Nuremberg for you today,other,0.7103758454322815,0.3,0.15458875332291863
+2025-03-08 22:25:31,Paris Jackson Wows at Vivienne Westwood in a Beauty Look Inspired by the Label’s Spring 2012 Show,other,0.4118617177009582,0.3,0.15453357454158723
+2025-03-09 00:10:02,"Parallex MD, Femi Bakre, gets surprise birthday bash",other,0.4843892753124237,0.3,0.15847011836087582
+2025-03-09 00:00:13,"I'm A Diehard Josh O'Connor Fan, And Bonus Track Is His Best Movie (Yes, Even More Than Challengers)",other,0.6302689611911774,0.3,0.1580961529276579
+2025-03-08 23:59:09,Ex-Cyclone Alfred power outages: Get the latest updates on affected suburbs,other,0.8014013636857271,0.3,0.15805557150632144
+2025-03-08 23:55:16,D’Tigers need early AfroBasket preparation – Gombe Bulls coach,other,0.7637651488184929,0.3,0.15790791774391014
+2025-03-08 23:53:56,"So, who designed the collapsed Cabagan-Sta. Maria bridge in Isabela?",crisis,0.843159593641758,0.9,0.4735717589706644
+2025-03-08 23:53:56,"So, who designed the collapsed Cabagan-Sta. Maria bridge in Isabela?",crisis,0.843159593641758,0.9,0.4735717589706644
+2025-03-08 23:45:39,Bruins bounce back a day after 'tough' sell-off,other,-0.839819211512804,0.3,0.15754286219679867
+2025-03-08 23:44:00,Thousands of Australians without power as ex-tropical cyclone lashes Queensland,other,0.0411193193867802,0.3,0.15748031189360379
+2025-03-08 23:22:08,Robbie Lawler to Be Enshrined in UFC Hall of Fame Modern Wing,other,0.8935242965817451,0.3,0.15665370404166046
+2025-03-09 01:18:09,"As Alfred bore down, this Gold Coast family had a lucky escape",gold,-0.2333424985408783,0.5,0.26848249749705794
+2025-03-09 01:18:09,India's rap rebel makes a comeback after battling addiction,other,0.001925379037857,0.3,0.16108949849823476
+2025-03-09 01:00:13,Ghost's Next Album Explained: Everything We Know About Their Sixth Release,other,0.9180200938135386,0.3,0.16039571442432465
+2025-03-09 00:52:57,Security Affairs newsletter Round 514 by Pierluigi Paganini – INTERNATIONAL EDITION,other,0.8747016713023186,0.3,0.16011544142819584
+2025-03-09 00:51:35,Can supplements actually boost your immune system? What real benefits do they have?,other,0.8142941445112228,0.3,0.16006278427582707
+2025-03-09 00:49:50,$3M Mega Millions Ticket Sold To Virginia Lottery Player,other,0.713024839758873,0.3,0.15999538271812255
+2025-03-09 00:47:45,Playing games and mock cooking shows fill up the hours without power,other,0.6910675503313541,0.3,0.1599151797740481
+2025-03-09 00:35:53,Fans Go Wild as ‘Bachelorette’ Alum Rachel Lindsay Finds Love Again After Being Ordered to Pay 'Gold Digger Husband' $500K,gold,0.3381232023239136,0.5,0.2657651831813406
+2025-03-09 00:30:00,"Race against April 2 deadline: For US tariff truce, government mulls 2-pronged strategy",other,0.4295328259468078,0.3,0.1592334791393387
+2025-03-09 02:06:50,Coca-Cola Gets Creative And Combative In Transfer Pricing Appeal,other,0.0819954276084899,0.3,0.1629880714501563
+2025-03-09 02:00:01,"How to Watch UFC 313, Pereira vs Ankalaev, Live Stream UFC, Fight Card, Time",other,0.8945894353091717,0.3,0.162720891018625
+2025-03-09 01:58:11,Why Local SSDs and Hard Drives Still Outshine Cloud Storage,other,0.8341636434197426,0.3,0.16264910796794357
+2025-03-09 01:55:08,Emergency flood alert issued after Hervey Bay smashed by heavy rainfall,crisis,0.0102367401123046,0.9,0.4875892716899878
+2025-03-09 01:51:42,Obsidian and the Birds: An Odyssey of Wonder from the Aztecs to the Quantum World,other,0.8184273466467857,0.3,0.16239551090400917
+2025-03-09 01:50:40,Why We Upgraded This Fidelity Equity Fund to Gold,gold,0.6374217569828033,0.5,0.2705918806381032
+2025-03-09 01:36:47,"With Snow League, Shaun White Creates The Contest He Always Wished For",other,0.880101416260004,0.3,0.16181354246318685
+2025-03-09 01:28:11,Track wind speed and rainfall as Alfred moves inland,other,0.9030137769877912,0.3,0.16147896482337645
+2025-03-09 02:54:25,"'Concealed under his shirt': Day after Ranya Rao arrest, visually impaired man caught for smuggling gold from Dubai at Bengaluru airport",gold,0.2595666460692882,0.5,0.27477561301043857
+2025-03-09 02:52:43,Aussies now in the ‘most dangerous 24 hours’ of ex-Cyclone Alfred,other,0.1056118570268154,0.3,0.1647979270412824
+2025-03-09 02:47:41,"ITX Gaming PC: Ryzen 7 7800X3D RX 9070 XT $2,899 | Ryzen 7 9800X3D RX 9070 XT $3,199 + $39 Delivery ($0 MEL C&C) @ GALAPOWER",other,0.901357300579548,0.3,0.16459841119986013
+2025-03-09 02:30:00,Accountancy’s Big Four dropped the ball – but the bounce went Vivian Nathan’s way,other,0.3726136684417724,0.3,0.16389937622664616
+2025-03-09 02:30:00,Irish women-led start-ups go for gold on European VC deals with 40pc increase in investment in 2024,gold,-0.8685677126049995,0.5,0.2731656270444103
+2025-03-09 04:09:11,"Crypto, Crime & Corruption: A memecoin family’s checkered past puts the presidency of Argentina’s Javier Milei in trouble",other,0.1357564311474561,0.3,0.16785889876738086
+2025-03-09 03:52:09,"Bitcoin Now Equivalent to Gold, Says Samson Mow - U.Today",gold,0.3378276526927948,0.5,0.2786202784493555
+2025-03-09 03:49:27,GDPNow and Other Predictions,other,0.7987085953354836,0.3,0.1670635696241231
+2025-03-09 05:19:13,14-Oz Gold Bond Age Renew Crepe Corrector Replenishing Body Lotion $7.97 w/ S&S + Free Shipping w/ Prime or on $35+ (0 replies),gold,0.7131949812173843,0.5,0.2845203305990144
+2025-03-09 05:19:13,14-Oz Gold Bond Age Renew Crepe Corrector Replenishing Body Lotion $7.97 w/ S&S + Free Shipping w/ Prime or on $35+,gold,0.6883649230003357,0.5,0.2845203305990144
+2025-03-09 05:15:03,Earthy Warm Ambiant Restaurants - Marc Ange Design Studio Decorates the Modern Muse Restaurant (TrendHunter.com),war,0.7902319580316544,0.9,0.5116232731693876
+2025-03-09 05:12:00,Aluthkade Court Murder: Ishara Sewwandi Still Missing,other,0.3634252492338419,0.3,0.17041594923845757
+2025-03-09 05:03:00,Why Stablecoins?,other,0.815318901091814,0.3,0.17004721331823927
+2025-03-09 05:02:31,Two friends open dream cafe in Toronto that's also a community hub,other,0.8480388298630714,0.3,0.17002743342331225
+2025-03-09 05:01:02,"'Wordle' Today #1,359 Hints, Clues and Answers for Sunday March 9 Game",other,0.9067410863935949,0.3,0.16996674397231706
+2025-03-09 05:00:00,"Old/New Testament Reading for Sunday March 9, 2025 (KJV)",other,0.8975970763713121,0.3,0.16992447872991853
+2025-03-09 05:00:00,How Instant Gratification Kills America,other,0.8276585303246975,0.3,0.16992447872991853
+2025-03-09 04:58:53,"17-year-old phenom ""bosses"" his first MLS start and leads NYCFC to first win of season",other,-0.7018379718065262,0.3,0.1698788168157
+2025-03-09 04:40:02,Weekly Update 09-Mar-2025,other,0.914965096861124,0.3,0.16910986560292868
+2025-03-09 04:25:23,Long wait as power down and phones out in many parts of south-east Qld,other,0.0877976603806018,0.3,0.16851465024729675
+2025-03-09 04:21:29,Trump’s Justice Dept. ousts national security officials in latest purge,other,0.1791932396590709,0.3,0.16835655040482786
+2025-03-09 06:19:00,Raymond James Forecasts Ivanhoe Mines Q1 Earnings,other,0.8884799368679523,0.3,0.17318623317294293
+2025-03-09 06:16:08,UFC 313 results: Magomed Ankalaev dethrones Alex Pereira to win light heavyweight title,other,0.5978964269161224,0.3,0.1730667865909957
+2025-03-09 06:14:46,Traders Purchase High Volume of Call Options on Fortuna Silver Mines (NYSE:FSM),other,-0.4342376589775085,0.3,0.17300987013078295
+2025-03-09 06:07:00,Greenland elections to be closely watched by the world — and Donald Trump,other,0.8650030493736267,0.3,0.17268677331328877
+2025-03-09 06:05:31,'Dana not happy': Fighters react to Alex Pereira's title loss to Magomed Ankalaev at UFC 313,other,0.0449928659945726,0.3,0.17262513463971998
+2025-03-09 06:03:00,Old wind turbine blades repurposed as sustainable surfboards,other,0.7919337227940559,0.3,0.17252060699114563
+2025-03-09 06:00:22,147 Logical Fallacies: A Master List With Examples,other,0.8842462785542011,0.3,0.17241130145194575
+2025-03-09 06:00:00,JP McManus: From fearless young punter to Cheltenham’s most successful racehorse owner,other,0.6841493099927902,0.3,0.17239608718712932
+2025-03-09 06:00:00,"Amy Broadhurst: ‘I was on the Irish team, then on the British team, now I’m on no team'",other,0.8900011666119099,0.3,0.17239608718712932
+2025-03-09 06:00:00,How FDR’s attack on the gold standard spawned an age of inflation,war,0.6055576503276825,0.9,0.517188261561388
+2025-03-09 06:00:00,“Cancer Decoded” on BrightU: How to address inflammation and prevent chronic illnesses and cancers,other,0.714938759803772,0.3,0.17239608718712932
+2025-03-09 06:00:00,Nicholas Rudaz on Steering Franck Muller’s Legacy With Style and Strategy,other,0.7687436565756798,0.3,0.17239608718712932
+2025-03-09 05:47:29,"Flash flooding still a risk, aftermath of ex Cyclone Alfred revealed",other,0.097882580012083,0.3,0.17187753188313729
+2025-03-09 05:26:16,"Sam Tanner, 15-year-old Sam Ruthe tie in dramatic 1500m final",other,0.8100953102111816,0.3,0.1710021029855092
+2025-03-09 05:23:01,IIFA 2025: The Internet Is Obsessed With This New Pic Of SRK,other,0.8303390219807625,0.3,0.17086839789426123
+2025-03-09 07:17:05,Lara Exploration (CVE:LRA) Trading Down 14.5% – Here’s What Happened,other,0.0464648278430104,0.3,0.17562425151094233
+2025-03-09 07:17:04,Alba Mineral Resources (LON:ALBA) Stock Price Down 7.1% – Should You Sell?,other,0.0639951303601265,0.3,0.17562354703634384
+2025-03-09 07:17:03,San Lorenzo Gold (CVE:SLG) Shares Up 28% – Time to Buy?,gold,-0.8742312081158161,0.5,0.2927047376076186
+2025-03-09 07:13:31,In pics: 'Weakened' Cyclone Alfred leaves Australia flooded,other,0.0882537346333265,0.3,0.1754735583321269
+2025-03-09 07:13:31,Kiyosaki rejects Bitcoin ETFs: Why he prefers real BTC over paper assets,other,0.8336666189134121,0.3,0.1754735583321269
+2025-03-09 07:11:25,Schools closed in Queensland and NSW because of ex-Tropical Cyclone Alfred: See the full list as storm aftermath continues,other,0.1041882988065481,0.3,0.17538489292652168
+2025-03-09 07:08:51,Raymond James Forecasts IAMGOLD’s FY2025 Earnings (NYSE:IAG),gold,0.8844895921647549,0.5,0.29212764156216486
+2025-03-09 07:08:51,Paradigm Capital Cuts Earnings Estimates for Hudbay Minerals,other,0.0595231214538216,0.3,0.17527658493729892
+2025-03-09 07:08:49,Raymond James Lowers Earnings Estimates for Hudbay Minerals,other,0.0282023297622799,0.3,0.17527517878008447
+2025-03-09 07:07:07,Raymond James Has Bearish Outlook for OceanaGold Q3 Earnings,gold,0.0294759105890989,0.5,0.29200579953103983
+2025-03-09 07:07:04,Gold Resource (NYSE:GORO) Earns Sell Rating from Analysts at StockNews.com,gold,0.3365520536899566,0.5,0.2920022856112687
+2025-03-09 07:06:12,Ankalaev upsets Pereira to win light-heavyweight belt,other,0.4186184108257293,0.3,0.17516483063210173
+2025-03-09 07:00:00,Romanian democracy: no place for the 'TikTok messiah' Calin Georgescu,other,0.792909674346447,0.3,0.1749036460171846
+2025-03-09 06:52:45,Freeport-McMoRan (NYSE:FCX) Stock Rating Upgraded by Deutsche Bank Aktiengesellschaft,other,-0.6337510794401169,0.3,0.17459872244621397
+2025-03-09 06:50:50,What is Zacks Research’s Estimate for Newmont Q2 Earnings?,other,0.9133186414837836,0.3,0.1745181993511332
+2025-03-09 06:50:37,Let’s All Mourn Pereira’s Loss At UFC 313,other,0.7984446510672569,0.3,0.1745090990769976
+2025-03-09 06:46:05,"Australia’s east coast battered by Alfred’s deadly winds, heavy rains",other,0.022958492860198,0.3,0.17431880213773326
+2025-03-09 06:45:56,Gold price rises by Rs 100 per tola,gold,-0.6025286614894867,0.5,0.29052084849299253
+2025-03-09 06:45:09,Security breach at Avalon Airport triggers national crackdown,other,0.0372527614235878,0.3,0.17427964912318789
+2025-03-09 06:43:54,Wild ancient version of football is still being played today,other,0.8805737160146236,0.3,0.17422722582545472
+2025-03-09 06:39:57,"UFC 313 -- Magomed Ankalaev vs. Alex Pereira: Results, winners, highlights, fight card, complete guide",other,0.9005470126867294,0.3,0.17406167182814133
+2025-03-09 06:39:31,"Aer Lingus, Pittsburgh Steelers Partner – But No Flights?",other,0.85512425750494,0.3,0.17404351936453757
+2025-03-09 06:37:08,Q1 EPS Estimates for OTCMKTS:FQVLF Raised by Raymond James,other,0.9003643840551376,0.3,0.1739437146481534
+2025-03-09 06:28:59,Brokerages Set Torex Gold Resources Inc. (TSE:TXG) Price Target at C$36.53,gold,0.8804216869175434,0.5,0.28933809446057435
+2025-03-09 06:28:54,Brokerages Set Centerra Gold Inc. (TSE:CG) Price Target at C$11.40,gold,0.8648160807788372,0.5,0.28933229145498324
+2025-03-09 08:13:01,Alamos Gold Inc. (NYSE:AGI) Receives $26.06 Consensus PT from Brokerages,gold,0.0489464402198791,0.5,0.296674096686792
+2025-03-09 08:11:06,"Principal Financial Group Inc. Has $125,000 Stock Holdings in Coeur Mining, Inc. (NYSE:CDE)",other,0.9259602706879376,0.3,0.17792236422755894
+2025-03-09 08:02:48,San Lorenzo Gold (CVE:SLG) Trading Up 28% – Here’s Why,gold,-0.7889091297984123,0.5,0.2959454986603293
+2025-03-09 08:02:47,San Lorenzo Gold (CVE:SLG) Stock Price Up 28% – Still a Buy?,gold,-0.9075687415897846,0.5,0.2959443115458815
+2025-03-09 08:02:46,Lara Exploration (CVE:LRA) Stock Price Down 14.5% – Here’s Why,other,0.0356123447418212,0.3,0.1775658746617174
+2025-03-09 08:01:31,'It's a struggle' - Djokovic loses again,other,0.1857578754425048,0.3,0.17751246286773295
+2025-03-09 08:01:00,South Carolina Convict set to be executed by Firing Squad + Comedian Elon Gold + Comedian Carol Leifer,gold,0.6365091875195503,0.5,0.2958173178098976
+2025-03-09 08:01:00,The Assad regime detained these 6 Syrian kids with their parents in 2013. Where are they now?,other,0.3533337358385324,0.3,0.17749039068593855
+2025-03-09 08:00:57,"Today in History: March 9, ‘Operation Meetinghouse’ firebombing devastates Tokyo",war,0.5472834333777428,0.9,0.5324647644420009
+2025-03-09 08:00:57,"Today in History: March 9, ‘Operation Meetinghouse’ firebombing devastates Tokyo",war,0.5472834333777428,0.9,0.5324647644420009
+2025-03-09 08:00:00,Apple Introduced Its Most Controversial MacBook 10 Years Ago Today,other,0.5381570495665073,0.3,0.17744767813029866
+2025-03-09 07:55:03,Lundin Mining (TSE:LUN) Given a C$16.60 Price Target at The Goldman Sachs Group,gold,0.4650453627109527,0.5,0.29539400382994235
+2025-03-09 07:54:53,Brokers Offer Predictions for Hudbay Minerals Q1 Earnings,other,0.8966092355549335,0.3,0.17722929301274326
+2025-03-09 07:50:44,San Lorenzo Gold (CVE:SLG) Trading Up 28% – Still a Buy?,gold,-0.9134845919907092,0.5,0.2950872728913209
+2025-03-09 07:50:43,Lara Exploration (CVE:LRA) Stock Price Down 14.5% – Should You Sell?,other,0.0662608612328767,0.3,0.1770516535316641
+2025-03-09 07:50:43,Lara Exploration (CVE:LRA) Stock Price Down 14.5% – Time to Sell?,other,0.0331632876768708,0.3,0.1770516535316641
+2025-03-09 07:50:43,Lara Exploration (CVE:LRA) Shares Down 14.5% – Here’s What Happened,other,0.0481176413595676,0.3,0.1770516535316641
+2025-03-09 07:50:43,Lara Exploration (CVE:LRA) Shares Down 14.5% – Should You Sell?,other,0.0367247005924582,0.3,0.1770516535316641
+2025-03-09 07:48:12,"Parts of south-east Queensland are flooding, so when will schools and shops open?",other,0.3452218268066644,0.3,0.17694444554565153
+2025-03-09 07:46:55,Critical Comparison: CleanSpark (NASDAQ:CLSK) versus Mercurity Fintech (NASDAQ:MFH),other,0.4790732264518738,0.3,0.1768898015668342
+2025-03-09 07:38:00,Australia: Trail of destruction as Storm Alfred rages,other,0.5136084109544754,0.3,0.176510598030465
+2025-03-09 07:24:41,"Daddy Lumba Celebrates Serwaa Amihere On Her Birthday, Writes A Touching Message On Instagram",other,0.7516680061817169,0.3,0.17594578654854134
+2025-03-09 03:00:41,Trump's Gold Card Visa Program Is Causing Panic In Real Estate Circles. Here's Why,crisis,0.7616968862712383,0.9,0.4953426343540251
+2025-03-09 09:18:45,Robinhood Markets (NASDAQ:HOOD) Shares Gap Down on Insider Selling,other,0.0133044524118304,0.3,0.1808429613076475
+2025-03-09 09:12:23,Hundreds of thousands left without power after near-cyclone sweeps over Australia,other,0.04442167468369,0.3,0.1805660670159853
+2025-03-09 09:12:21,Weston and Stoecker win silver at skeleton Worlds,other,-0.2566306889057159,0.3,0.18056461842387636
+2025-03-09 09:00:52,Fortuna Silver Mines (TSE:FVI) Trading 5% Higher – What’s Next?,other,0.3918923437595367,0.3,0.18006626942084222
+2025-03-09 08:54:19,India V/s New Zealand Final : All you need to know about the ICC Champions Trophy 2025,other,0.8908286727964878,0.3,0.17978263145102488
+2025-03-09 08:54:16,ICC Champions Trophy: The story of the silver trophy with the golden ball,gold,0.8488228246569633,0.5,0.29963411332478956
+2025-03-09 08:51:06,The incredible journey of two princes from Mozambique whose lives were upended by the slave trade,other,0.7496562525629997,0.3,0.17964350213000946
+2025-03-09 08:44:56,US Bancorp DE Reduces Holdings in Sprott Physical Gold Trust (NYSEARCA:PHYS),gold,0.8071539029479027,0.5,0.29896179752524726
+2025-03-09 08:44:29,Mass blackouts in storm-hit eastern Australia,other,0.0422873133793473,0.3,0.179357652267729
+2025-03-09 08:43:14,"Fisher Asset Management LLC Invests $215,000 in VanEck Junior Gold Miners ETF (NYSEARCA:GDXJ)",gold,0.8034472167491913,0.5,0.29883950251208957
+2025-03-09 08:37:46,Fantasy baseball: Look to draft second basemen who can play other positions,other,0.8689277358353138,0.3,0.17906794746207014
+2025-03-09 08:34:47,Best Crypto to Buy After Top Analyst Says US Bitcoin Reserve Could Increase Crypto Adoption,other,-0.8592089340090752,0.3,0.17893941977169506
+2025-03-09 08:28:49,DRDGOLD (NYSE:DRD) Cut to “Hold” at StockNews.com,gold,0.7115286812186241,0.5,0.297804401800963
+2025-03-09 08:21:01,"Joey Wat Sells 37,252 Shares of Yum China Holdings, Inc. (NYSE:YUMC) Stock",other,0.9293085057288408,0.3,0.17834751952903596
+2025-03-09 10:17:02,I stayed in a 5-star hotel in Salt Lake City and couldn't believe my 880-square-foot suite cost $340 a night,other,0.8338189646601677,0.3,0.18339759442710724
+2025-03-09 10:08:20,Sena Tomita and Yuto Totsuka Take Historic First Wins at The Snow League’s Debut at Aspen Snowmass,other,-0.2287246286869049,0.3,0.18301398324395007
+2025-03-09 10:00:07,MLB notes: Red Sox second base battle may be coming to a head in spring training,other,0.138361781835556,0.3,0.18265242058989578
+2025-03-09 10:00:00,The Star Trek Book That Predicted Patrick Stewart's Marvel Future,war,0.8260165676474571,0.9,0.5479418759601326
+2025-03-09 09:40:00,People Are Always Shocked by Who My Best Friend Is. But We Have Something Undeniably Special.,other,0.7683972641825676,0.3,0.18177022778996682
+2025-03-09 09:38:15,Mikaela Shiffrin sets World Cup podiums record with 3rd place in a slalom won by Katharina Truppe,other,-0.2149054408073425,0.3,0.18169368534724484
+2025-03-09 09:31:33,2025 Akwaaba Festival: Bessa Simons Presents Two Awards To Sparqlyn For Promoting Ghanaian Music,war,-0.7140980213880539,0.9,0.5442028048348406
+2025-03-09 09:24:54,Steward Partners Investment Advisory LLC Has $2.28 Million Holdings in SPDR Gold MiniShares Trust (NYSEARCA:GLDM),war,0.9051248468458652,0.9,0.5433325070112702
+2025-03-09 11:11:46,"2025 will be 'best year of my life', says GB's Azu",other,-0.4673692584037781,0.3,0.18582947435440653
+2025-03-09 11:03:59,"Baba Tee Shares How He Met Lande's Wife, Claims He Wasn't Aware She Was Married: ""Provide Evidence""",war,0.8805542476475239,0.9,0.5564450785262999
+2025-03-09 11:00:54,"10 years ago today, Apple launched a revolutionary MacBook that failed spectacularly",other,0.4800467491149902,0.3,0.18534410078282948
+2025-03-09 11:00:41,IIFL Finance opens 7 'Shakti' branches on Women's Day,other,0.6286920309066772,0.3,0.1853344359906599
+2025-03-09 11:00:00,"‘When I proposed to my wife, I made it a condition that she learn the words of Good Old Arsenal, released before when we won the Double. She did it, too’: Arsenal legend stipulation he made his partner over famous 1971 Gunners song",other,0.7962276414036751,0.3,0.18530395802408925
+2025-03-09 11:00:00,Meme History: Cash Me Ousside,other,0.8596205785870552,0.3,0.18530395802408925
+2025-03-09 11:00:00,A Novel About a Father’s Choice,other,0.8358057998120785,0.3,0.18530395802408925
+2025-03-09 10:58:13,The Worst Skincare Advice: A Cautionary Tale of Missteps in Beauty and Health,other,0.6249422207474709,0.3,0.18522444157114862
+2025-03-09 10:46:41,Corneille Nangaa: DR Congo offers $5m reward for arrest of AFC leader,war,-0.7712164670228958,0.9,0.554133026723059
+2025-03-09 10:46:41,DR Congo offers $5m bounties for rebel leaders,other,-0.5261350870132446,0.3,0.18471100890768632
+2025-03-09 10:40:04,"Archaeologists can't believe it: 3,000-year-old gold mine discovered in Egypt that looks like a golden city",gold,0.7851641550660133,0.5,0.3073618259949663
+2025-03-09 10:39:49,Hundreds of thousands of Australians without power as storm Alfred lashes Queensland,other,0.047907255589962,0.3,0.18440599973376032
+2025-03-09 10:38:40,McQueen Fall 2025: Raw Opulence Meets Commercial Cool in a Collection That’s Another Stride Forward for the House,war,-0.1282123625278473,0.9,0.5530649020833319
+2025-03-09 12:21:14,Canada's Jack Crawford wins silver in World Cup super-G at Kvitfjell in Norway,other,0.2594160437583923,0.3,0.1889624683839546
+2025-03-09 12:21:14,Canada's Jack Crawford wins silver in World Cup super-G at Kvitfjell,other,0.2231338620185852,0.3,0.1889624683839546
+2025-03-09 12:16:01,"Shul runnings: The Israeli bobsled, skeleton racing teams with Olympic ambitions",other,0.8647655881941319,0.3,0.18872536977381799
+2025-03-09 12:00:00,Spies and scandal: How Credit Suisse went out of business,other,0.6556559447199106,0.3,0.18799926615879844
+2025-03-09 11:56:14,Realme Narzo 80x 5G Memory and Color Options Leaked,other,0.8323674649000168,0.3,0.18782891328010815
+2025-03-09 11:47:25,Sunday Notes: Quinn Priester Is Poised To Turn a Corner In Boston,other,0.5339930802583694,0.3,0.1874307702253463
+2025-03-09 11:45:09,"Keeler: What’s Deion Sanders worth to CU Buffs? About $100 million annually by 2030, expert says",other,0.8073778674006462,0.3,0.187328548533248
+2025-03-09 11:35:29,SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 36,war,0.8703149277716875,0.9,0.5606796857163439
+2025-03-09 11:34:42,Asset allocation trends among India's wealthy – Blending traditional and alternative investments,other,-0.0319310426712036,0.3,0.18685799698487346
+2025-03-09 11:30:17,"‘Maximize The Value’—Trump’s Price Plan For Bitcoin, XRP, ETH, SOL And ADA Revealed",other,-0.3245917856693268,0.3,0.1866594750579687
+2025-03-09 11:30:00,The FAA’s Troubles Are More Serious Than You Know,other,0.2447116449475288,0.3,0.18664674689061572

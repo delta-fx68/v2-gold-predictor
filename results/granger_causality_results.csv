@@ -1,0 +1,12 @@
+feature,min_p_value,best_lag,significant
+gld_price,7.322453786777877e-20,5,True
+dxy_close_DX-Y.NYB,0.0001048813962489699,5,True
+low,0.004093438334890597,5,True
+gld_volume,0.008011961924316328,1,True
+open,0.02203147381145664,3,True
+close,0.03706812001459722,5,True
+high,0.06721191070860426,3,False
+tick_volume,0.08123029689538148,3,False
+spread,0.08547962027944986,4,False
+treasury_10y_yield_^TNX,0.18267885464643213,4,False
+fed_funds_rate_^IRX,0.23919147820984699,1,False

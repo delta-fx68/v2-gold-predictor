@@ -1,0 +1,25 @@
+Gold Price Prediction Model Comparison
+Date: 2025-03-09 19:16:12
+Forecast Horizon: 24 hours
+
+LightGBM Metrics:
+  RMSE: 430.8963
+  MAE: 379.1125
+  R²: -3.5497
+
+LSTM Metrics:
+  RMSE: 832.7895
+  MAE: 808.1304
+  R²: -16.1398
+
+Top 10 Features (SHAP Analysis):
+  1. gld_price
+  2. close
+  3. low
+  4. treasury_10y_yield_^TNX
+  5. open
+  6. high
+  7. fed_funds_rate_^IRX
+  8. spread
+  9. dxy_close_DX-Y.NYB
+  10. gld_volume

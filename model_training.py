@@ -5,12 +5,29 @@ import lightgbm as lgb
 import shap
 import matplotlib.pyplot as plt
 from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+import tensorflow as tf
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import LSTM, Dense, Dropout
 from tensorflow.keras.callbacks import EarlyStopping
 from sklearn.preprocessing import MinMaxScaler
 import joblib
 from datetime import datetime
+
+# Check for GPU availability and configure TensorFlow
+print("Checking for GPU availability...")
+gpus = tf.config.list_physical_devices('GPU')
+if gpus:
+    try:
+        # Configure TensorFlow to use memory growth
+        for gpu in gpus:
+            tf.config.experimental.set_memory_growth(gpu, True)
+        print(f"GPU is available: {len(gpus)} GPU(s) detected")
+        print(f"GPU Name: {tf.test.gpu_device_name()}")
+        print(f"Using CUDA 12.8")
+    except RuntimeError as e:
+        print(f"GPU configuration error: {e}")
+else:
+    print("No GPU found. Using CPU for training.")
 
 # Configuration
 DATA_DIR = "data"
@@ -46,6 +63,16 @@ def prepare_data(df, target_col='close', forecast_horizon=FORECAST_HORIZON):
     
     # Get feature columns (exclude time and target)
     feature_cols = [col for col in df.columns if col not in ['time', f'target_{forecast_horizon}h']]
+    
+    # Ensure all feature columns contain numeric data only
+    numeric_cols = []
+    for col in feature_cols:
+        if pd.api.types.is_numeric_dtype(df[col]):
+            numeric_cols.append(col)
+        else:
+            print(f"Dropping non-numeric column: {col}")
+    
+    feature_cols = numeric_cols
     
     # Split into train and test (80/20)
     train_size = int(len(df) * 0.8)
@@ -85,6 +112,13 @@ def train_lightgbm(X_train, X_test, y_train, y_test, feature_names):
         'bagging_freq': 5,
         'verbose': -1
     }
+    
+    # Add GPU parameters if available
+    if gpus:
+        print("Using GPU for LightGBM training")
+        params['device'] = 'gpu'
+        params['gpu_platform_id'] = 0
+        params['gpu_device_id'] = 0
     
     # Train with early stopping
     model = lgb.train(
@@ -188,7 +222,7 @@ def prepare_lstm_data(train_df, test_df, feature_cols, target_col, sequence_leng
 
 def train_lstm(X_train, X_test, y_train, y_test, n_features):
     """
-    Train a simple LSTM model
+    Train a simple LSTM model using GPU if available
     
     Returns:
         Trained model, predictions
@@ -203,8 +237,14 @@ def train_lstm(X_train, X_test, y_train, y_test, n_features):
     model.add(Dropout(0.2))
     model.add(Dense(1))
     
-    # Compile model
-    model.compile(optimizer='adam', loss='mse')
+    # Compile model with optimized settings for GPU
+    if gpus:
+        print("Using GPU for LSTM training")
+        optimizer = tf.keras.optimizers.Adam(learning_rate=0.001)
+    else:
+        optimizer = 'adam'
+    
+    model.compile(optimizer=optimizer, loss='mse')
     
     # Early stopping
     early_stop = EarlyStopping(monitor='val_loss', patience=10, restore_best_weights=True)
@@ -213,7 +253,7 @@ def train_lstm(X_train, X_test, y_train, y_test, n_features):
     history = model.fit(
         X_train, y_train,
         epochs=100,
-        batch_size=32,
+        batch_size=64,  # Increased batch size for GPU
         validation_data=(X_test, y_test),
         callbacks=[early_stop],
         verbose=1
@@ -293,6 +333,17 @@ def main():
     X_train_lstm, X_test_lstm, y_train_lstm, y_test_lstm = prepare_lstm_data(
         train_df, test_df, feature_names, target_col
     )
+    
+    # Check for NaN values
+    if np.isnan(X_train_lstm).any() or np.isnan(y_train_lstm).any():
+        print("Warning: NaN values found in LSTM training data. Filling with zeros.")
+        X_train_lstm = np.nan_to_num(X_train_lstm, nan=0.0)
+        y_train_lstm = np.nan_to_num(y_train_lstm, nan=0.0)
+    
+    if np.isnan(X_test_lstm).any() or np.isnan(y_test_lstm).any():
+        print("Warning: NaN values found in LSTM test data. Filling with zeros.")
+        X_test_lstm = np.nan_to_num(X_test_lstm, nan=0.0)
+        y_test_lstm = np.nan_to_num(y_test_lstm, nan=0.0)
     
     # Train LSTM model
     lstm_model, lstm_pred = train_lstm(X_train_lstm, X_test_lstm, y_train_lstm, y_test_lstm, len(feature_names))
